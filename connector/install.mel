@@ -1,0 +1,34 @@
+// Select a shelf, then drop this file into the Maya viewport.
+global proc dreamSpaceInstallGraphConnector()
+{
+    global string $gShelfTopLevel;
+    string $shelf = `tabLayout -query -selectTab $gShelfTopLevel`;
+    string $origin = `whatIs dreamSpaceInstallGraphConnector`;
+    string $path = `substitute "^Mel procedure found in: " $origin ""`;
+    string $name = "bifrost_compound_connector.py";
+    string $source = dirname($path) + "/" + $name;
+    string $dest = `internalVar -userScriptDir` + $name;
+    if (!`filetest -f $source`)
+        error ("Extract install.mel and " + $name + " together, then drop install.mel again.");
+    if (`filetest -e $dest`) {
+        if (!python("__import__('filecmp').cmp(\"" + encodeString($source) + "\", \"" + encodeString($dest) + "\", shallow=False)"))
+            error ("Another connector is installed at " + $dest + ". Move it aside, restart Maya and drop install.mel again.");
+    } else {
+        sysFile -makeDir (`internalVar -userScriptDir`);
+        if (!`sysFile -copy $dest $source`)
+            error ("Could not copy the connector to " + $dest);
+    }
+
+    string $cmd = "import bifrost_compound_connector\nbifrost_compound_connector.show()";
+    string $items[] = `shelfLayout -query -childArray $shelf`;
+    for ($item in $items) {
+        string $button = $shelf + "|" + $item;
+        if (`shelfButton -exists $button` && `shelfButton -query -command $button` == $cmd) {
+            shelfButton -edit -image1 "dagNode.svg" $button;
+            return;
+        }
+    }
+    shelfButton -parent $shelf -label "Bifrost Graph Connector" -annotation "Bifrost Graph Connector"
+        -image1 "dagNode.svg" -sourceType "python" -command $cmd;
+}
+dreamSpaceInstallGraphConnector();

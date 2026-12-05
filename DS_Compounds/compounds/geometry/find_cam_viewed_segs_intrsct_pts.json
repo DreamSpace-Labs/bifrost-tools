@@ -1,0 +1,3948 @@
+{
+  "header": {
+    "metadata": [
+      {
+        "metaName": "adskFileFormatVersion",
+        "metaValue": "100L"
+      }
+    ]
+  },
+  "namespaces": [],
+  "types": [],
+  "compounds": [
+    {
+      "name": "DS::Geometry::find_cam_viewed_segs_intrsct_pts",
+      "uriImported": "stream:/DreamEngineShape",
+      "metadata": [
+        {
+          "metaName": "io_nodes",
+          "metadata": [
+            {
+              "metaName": "io_inodes",
+              "metadata": [
+                {
+                  "metaName": "input",
+                  "metadata": [
+                    {
+                      "metaName": "DisplayMode",
+                      "metaType": "string",
+                      "metaValue": "2"
+                    },
+                    {
+                      "metaName": "LayoutPos",
+                      "metaType": "string",
+                      "metaValue": "-377 -452"
+                    },
+                    {
+                      "metaName": "io_ports",
+                      "metadata": [
+                        {
+                          "metaName": "intrsct_t_epsilon"
+                        }
+                      ]
+                    },
+                    {
+                      "metaName": "zValue",
+                      "metaType": "string",
+                      "metaValue": "40.000000"
+                    }
+                  ]
+                },
+                {
+                  "metaName": "input1",
+                  "metadata": [
+                    {
+                      "metaName": "DisplayMode",
+                      "metaType": "string",
+                      "metaValue": "2"
+                    },
+                    {
+                      "metaName": "io_ports",
+                      "metadata": [
+                        {
+                          "metaName": "camera_postion"
+                        },
+                        {
+                          "metaName": "segment_1_endpoint_1"
+                        },
+                        {
+                          "metaName": "segment_1_endpoint_2"
+                        },
+                        {
+                          "metaName": "segment_2_endpoint_1"
+                        },
+                        {
+                          "metaName": "segment_2_endpoint_2"
+                        }
+                      ]
+                    },
+                    {
+                      "metaName": "LayoutPos",
+                      "metaType": "string",
+                      "metaValue": "-377 88"
+                    },
+                    {
+                      "metaName": "zValue",
+                      "metaType": "string",
+                      "metaValue": "33.000000"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "metaName": "io_onodes",
+              "metadata": [
+                {
+                  "metaName": "output2",
+                  "metadata": [
+                    {
+                      "metaName": "DisplayMode",
+                      "metaType": "string",
+                      "metaValue": "2"
+                    },
+                    {
+                      "metaName": "io_ports",
+                      "metadata": [
+                        {
+                          "metaName": "segment_1_intrsct_pt"
+                        },
+                        {
+                          "metaName": "segment_2_intrsct_pt"
+                        }
+                      ]
+                    },
+                    {
+                      "metaName": "LayoutPos",
+                      "metaType": "string",
+                      "metaValue": "1423 -542"
+                    },
+                    {
+                      "metaName": "zValue",
+                      "metaType": "string",
+                      "metaValue": "36.000000"
+                    }
+                  ]
+                },
+                {
+                  "metaName": "output3",
+                  "metadata": [
+                    {
+                      "metaName": "DisplayMode",
+                      "metaType": "string",
+                      "metaValue": "2"
+                    },
+                    {
+                      "metaName": "io_ports",
+                      "metadata": [
+                        {
+                          "metaName": "found"
+                        }
+                      ]
+                    },
+                    {
+                      "metaName": "LayoutPos",
+                      "metaType": "string",
+                      "metaValue": "1423 -332"
+                    },
+                    {
+                      "metaName": "zValue",
+                      "metaType": "string",
+                      "metaValue": "37.000000"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "metaName": "sticky_note4",
+          "metadata": [
+            {
+              "metaName": "type",
+              "metaType": "string",
+              "metaValue": "sticky_note"
+            },
+            {
+              "metaName": "color",
+              "metaType": "string",
+              "metaValue": "#ff7b99d5"
+            },
+            {
+              "metaName": "fontSize",
+              "metaType": "string",
+              "metaValue": "6"
+            },
+            {
+              "metaName": "text",
+              "metaType": "string",
+              "metaValue": "Calculate each plane normal and take the normals' cross to find the intersection line between the planes. Using planes implicitly this way reduces dimensionality (3D to 2D) and hence simplifies calculations to improve numerical stability."
+            },
+            {
+              "metaName": "zValue",
+              "metaType": "string",
+              "metaValue": "43.000000"
+            },
+            {
+              "metaName": "coords",
+              "metaType": "string",
+              "metaValue": "129.165 -524.925 481.475 92"
+            }
+          ]
+        },
+        {
+          "metaName": "sticky_note3",
+          "metadata": [
+            {
+              "metaName": "type",
+              "metaType": "string",
+              "metaValue": "sticky_note"
+            },
+            {
+              "metaName": "color",
+              "metaType": "string",
+              "metaValue": "#ff7b99d5"
+            },
+            {
+              "metaName": "fontSize",
+              "metaType": "string",
+              "metaValue": "6"
+            },
+            {
+              "metaName": "text",
+              "metaType": "string",
+              "metaValue": "Calculate t (fraction of distance along segment intersection occurs) using ray-to-segment intersection algorithm with plns_intrsct_line_dir as the ray direction vector. Finally, check if t lies within the segment (between 0 and 1)"
+            },
+            {
+              "metaName": "zValue",
+              "metaType": "string",
+              "metaValue": "42.000000"
+            },
+            {
+              "metaName": "coords",
+              "metaType": "string",
+              "metaValue": "555.978 -662.292 459.891 92"
+            }
+          ]
+        },
+        {
+          "metaName": "_recentNode_",
+          "metaType": "string",
+          "metaValue": "output"
+        },
+        {
+          "metaName": "ViewportRect",
+          "metaType": "string",
+          "metaValue": "-1173 -1181.92 3398 2205.84"
+        },
+        {
+          "metaName": "DisplayMode",
+          "metaType": "string",
+          "metaValue": "2"
+        },
+        {
+          "metaName": "zValue",
+          "metaType": "string",
+          "metaValue": "45.000000"
+        },
+        {
+          "metaName": "LayoutPos",
+          "metaType": "string",
+          "metaValue": "-76 -366.41"
+        },
+        {
+          "metaName": "documentation",
+          "metaValue": "../../docs/ENU/find_cam_viewed_segs_intrsct_pts.md",
+          "metaType": "string"
+        },
+        {
+          "metaName": "icon",
+          "metaValue": "../../icons/DS.png",
+          "metaType": "string"
+        }
+      ],
+      "ports": [
+        {
+          "portName": "intrsct_t_epsilon",
+          "portDirection": "input",
+          "portType": "float",
+          "portDefault": "1.00000001e-07f"
+        },
+        {
+          "portName": "camera_postion",
+          "portDirection": "input",
+          "portType": "Math::float3",
+          "portDefault": {
+            "x": "0f",
+            "y": "0f",
+            "z": "0f"
+          }
+        },
+        {
+          "portName": "segment_1_endpoint_1",
+          "portDirection": "input",
+          "portType": "Math::float3",
+          "portDefault": {
+            "x": "0f",
+            "y": "0f",
+            "z": "0f"
+          }
+        },
+        {
+          "portName": "segment_1_endpoint_2",
+          "portDirection": "input",
+          "portType": "Math::float3",
+          "portDefault": {
+            "x": "0f",
+            "y": "0f",
+            "z": "0f"
+          }
+        },
+        {
+          "portName": "segment_2_endpoint_1",
+          "portDirection": "input",
+          "portType": "Math::float3",
+          "portDefault": {
+            "x": "0f",
+            "y": "0f",
+            "z": "0f"
+          }
+        },
+        {
+          "portName": "segment_2_endpoint_2",
+          "portDirection": "input",
+          "portType": "Math::float3",
+          "portDefault": {
+            "x": "0f",
+            "y": "0f",
+            "z": "0f"
+          }
+        },
+        {
+          "portName": "found",
+          "portDirection": "output",
+          "portType": "bool"
+        },
+        {
+          "portName": "segment_1_intrsct_pt",
+          "portDirection": "output",
+          "portType": "Math::float3"
+        },
+        {
+          "portName": "segment_2_intrsct_pt",
+          "portDirection": "output",
+          "portType": "Math::float3"
+        }
+      ],
+      "compounds": [
+        {
+          "name": "calc_planes_intersection_line_direction",
+          "uriImported": "stream:/DreamEngineShape",
+          "metadata": [
+            {
+              "metaName": "_recentNode_",
+              "metaType": "string",
+              "metaValue": "BifrostGraph,User::Compounds,ac_find_ray_seg_intersect"
+            },
+            {
+              "metaName": "ViewportRect",
+              "metaType": "string",
+              "metaValue": "-1069 -745 2138 1490"
+            },
+            {
+              "metaName": "io_nodes",
+              "metadata": [
+                {
+                  "metaName": "io_inodes",
+                  "metadata": [
+                    {
+                      "metaName": "input",
+                      "metadata": [
+                        {
+                          "metaName": "DisplayMode",
+                          "metaType": "string",
+                          "metaValue": "2"
+                        },
+                        {
+                          "metaName": "LayoutPos",
+                          "metaType": "string",
+                          "metaValue": "-998 -348"
+                        },
+                        {
+                          "metaName": "zValue",
+                          "metaType": "string",
+                          "metaValue": "33.000000"
+                        },
+                        {
+                          "metaName": "io_ports",
+                          "metadata": [
+                            {
+                              "metaName": "cam_to_seg1_ep1_in"
+                            },
+                            {
+                              "metaName": "cam_to_seg2_ep1_in"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "metaName": "input1",
+                      "metadata": [
+                        {
+                          "metaName": "DisplayMode",
+                          "metaType": "string",
+                          "metaValue": "2"
+                        },
+                        {
+                          "metaName": "LayoutPos",
+                          "metaType": "string",
+                          "metaValue": "-998 102"
+                        },
+                        {
+                          "metaName": "zValue",
+                          "metaType": "string",
+                          "metaValue": "37.000000"
+                        },
+                        {
+                          "metaName": "io_ports",
+                          "metadata": [
+                            {
+                              "metaName": "seg1_ep1_in"
+                            },
+                            {
+                              "metaName": "seg1_ep2_in"
+                            },
+                            {
+                              "metaName": "seg2_ep1_in"
+                            },
+                            {
+                              "metaName": "seg2_ep2_in"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "metaName": "input2",
+                      "metadata": [
+                        {
+                          "metaName": "DisplayMode",
+                          "metaType": "string",
+                          "metaValue": "2"
+                        },
+                        {
+                          "metaName": "LayoutPos",
+                          "metaType": "string",
+                          "metaValue": "-998 -588"
+                        },
+                        {
+                          "metaName": "zValue",
+                          "metaType": "string",
+                          "metaValue": "39.000000"
+                        },
+                        {
+                          "metaName": "io_ports",
+                          "metadata": [
+                            {
+                              "metaName": "seg1_ep1_to_ep2_in"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "metaName": "input3",
+                      "metadata": [
+                        {
+                          "metaName": "DisplayMode",
+                          "metaType": "string",
+                          "metaValue": "2"
+                        },
+                        {
+                          "metaName": "LayoutPos",
+                          "metaType": "string",
+                          "metaValue": "-998 -78"
+                        },
+                        {
+                          "metaName": "zValue",
+                          "metaType": "string",
+                          "metaValue": "36.000000"
+                        },
+                        {
+                          "metaName": "io_ports",
+                          "metadata": [
+                            {
+                              "metaName": "seg2_ep1_to_ep2_in"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "metaName": "io_onodes",
+                  "metadata": [
+                    {
+                      "metaName": "output6",
+                      "metadata": [
+                        {
+                          "metaName": "DisplayMode",
+                          "metaType": "string",
+                          "metaValue": "2"
+                        },
+                        {
+                          "metaName": "LayoutPos",
+                          "metaType": "string",
+                          "metaValue": "832 132"
+                        },
+                        {
+                          "metaName": "zValue",
+                          "metaType": "string",
+                          "metaValue": "43.000000"
+                        },
+                        {
+                          "metaName": "io_ports",
+                          "metadata": [
+                            {
+                              "metaName": "seg1_ep1"
+                            },
+                            {
+                              "metaName": "seg1_ep2"
+                            },
+                            {
+                              "metaName": "seg2_ep1"
+                            },
+                            {
+                              "metaName": "seg2_ep2"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "metaName": "output3",
+                      "metadata": [
+                        {
+                          "metaName": "DisplayMode",
+                          "metaType": "string",
+                          "metaValue": "2"
+                        },
+                        {
+                          "metaName": "LayoutPos",
+                          "metaType": "string",
+                          "metaValue": "832 -258"
+                        },
+                        {
+                          "metaName": "zValue",
+                          "metaType": "string",
+                          "metaValue": "41.000000"
+                        },
+                        {
+                          "metaName": "io_ports",
+                          "metadata": [
+                            {
+                              "metaName": "cam_to_seg1_ep1"
+                            },
+                            {
+                              "metaName": "cam_to_seg2_ep1"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "metaName": "output2",
+                      "metadata": [
+                        {
+                          "metaName": "DisplayMode",
+                          "metaType": "string",
+                          "metaValue": "2"
+                        },
+                        {
+                          "metaName": "LayoutPos",
+                          "metaType": "string",
+                          "metaValue": "832 -468"
+                        },
+                        {
+                          "metaName": "zValue",
+                          "metaType": "string",
+                          "metaValue": "40.000000"
+                        },
+                        {
+                          "metaName": "io_ports",
+                          "metadata": [
+                            {
+                              "metaName": "are_plns_parallel"
+                            },
+                            {
+                              "metaName": "plns_intrsct_line_dir"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "metaName": "output1",
+                      "metadata": [
+                        {
+                          "metaName": "DisplayMode",
+                          "metaType": "string",
+                          "metaValue": "2"
+                        },
+                        {
+                          "metaName": "LayoutPos",
+                          "metaType": "string",
+                          "metaValue": "832 -648"
+                        },
+                        {
+                          "metaName": "zValue",
+                          "metaType": "string",
+                          "metaValue": "44.000000"
+                        },
+                        {
+                          "metaName": "io_ports",
+                          "metadata": [
+                            {
+                              "metaName": "seg1_ep1_to_ep2"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "metaName": "output7",
+                      "metadata": [
+                        {
+                          "metaName": "DisplayMode",
+                          "metaType": "string",
+                          "metaValue": "2"
+                        },
+                        {
+                          "metaName": "LayoutPos",
+                          "metaType": "string",
+                          "metaValue": "832 -48"
+                        },
+                        {
+                          "metaName": "zValue",
+                          "metaType": "string",
+                          "metaValue": "42.000000"
+                        },
+                        {
+                          "metaName": "io_ports",
+                          "metadata": [
+                            {
+                              "metaName": "seg2_ep1_to_ep2"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "ports": [
+            {
+              "portName": "cam_to_seg1_ep1_in",
+              "portDirection": "input"
+            },
+            {
+              "portName": "cam_to_seg2_ep1_in",
+              "portDirection": "input"
+            },
+            {
+              "portName": "seg1_ep1_in",
+              "portDirection": "input"
+            },
+            {
+              "portName": "seg1_ep2_in",
+              "portDirection": "input"
+            },
+            {
+              "portName": "seg2_ep1_in",
+              "portDirection": "input"
+            },
+            {
+              "portName": "seg2_ep2_in",
+              "portDirection": "input"
+            },
+            {
+              "portName": "seg1_ep1_to_ep2_in",
+              "portDirection": "input"
+            },
+            {
+              "portName": "seg2_ep1_to_ep2_in",
+              "portDirection": "input"
+            },
+            {
+              "portName": "are_plns_parallel",
+              "portDirection": "output"
+            },
+            {
+              "portName": "cam_to_seg1_ep1",
+              "portDirection": "output"
+            },
+            {
+              "portName": "seg1_ep1_to_ep2",
+              "portDirection": "output"
+            },
+            {
+              "portName": "seg1_ep1",
+              "portDirection": "output"
+            },
+            {
+              "portName": "seg1_ep2",
+              "portDirection": "output"
+            },
+            {
+              "portName": "plns_intrsct_line_dir",
+              "portDirection": "output"
+            },
+            {
+              "portName": "cam_to_seg2_ep1",
+              "portDirection": "output"
+            },
+            {
+              "portName": "seg2_ep1_to_ep2",
+              "portDirection": "output"
+            },
+            {
+              "portName": "seg2_ep1",
+              "portDirection": "output"
+            },
+            {
+              "portName": "seg2_ep2",
+              "portDirection": "output"
+            }
+          ],
+          "compounds": [
+            {
+              "name": "calc_plns_intrsct_line_dir__test_is_parallel",
+              "uriImported": "stream:/DreamEngineShape",
+              "metadata": [
+                {
+                  "metaName": "_recentNode_",
+                  "metaType": "string",
+                  "metaValue": "BifrostGraph,Core::Math,normal_and_tangent_to_orientation"
+                },
+                {
+                  "metaName": "ViewportRect",
+                  "metaType": "string",
+                  "metaValue": "-1069 -745 2138 1490"
+                },
+                {
+                  "metaName": "io_nodes",
+                  "metadata": [
+                    {
+                      "metaName": "io_inodes",
+                      "metadata": [
+                        {
+                          "metaName": "input",
+                          "metadata": [
+                            {
+                              "metaName": "DisplayMode",
+                              "metaType": "string",
+                              "metaValue": "2"
+                            },
+                            {
+                              "metaName": "LayoutPos",
+                              "metaType": "string",
+                              "metaValue": "-660 -146"
+                            },
+                            {
+                              "metaName": "zValue",
+                              "metaType": "string",
+                              "metaValue": "37.000000"
+                            },
+                            {
+                              "metaName": "io_ports",
+                              "metadata": [
+                                {
+                                  "metaName": "pln1_normal"
+                                },
+                                {
+                                  "metaName": "pln2_normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "metaName": "io_onodes",
+                      "metadata": [
+                        {
+                          "metaName": "output",
+                          "metadata": [
+                            {
+                              "metaName": "DisplayMode",
+                              "metaType": "string",
+                              "metaValue": "2"
+                            },
+                            {
+                              "metaName": "LayoutPos",
+                              "metaType": "string",
+                              "metaValue": "450 -416"
+                            },
+                            {
+                              "metaName": "zValue",
+                              "metaType": "string",
+                              "metaValue": "35.000000"
+                            },
+                            {
+                              "metaName": "io_ports",
+                              "metadata": [
+                                {
+                                  "metaName": "are_plns_parallel"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "metaName": "output1",
+                          "metadata": [
+                            {
+                              "metaName": "DisplayMode",
+                              "metaType": "string",
+                              "metaValue": "2"
+                            },
+                            {
+                              "metaName": "LayoutPos",
+                              "metaType": "string",
+                              "metaValue": "450 -146"
+                            },
+                            {
+                              "metaName": "zValue",
+                              "metaType": "string",
+                              "metaValue": "36.000000"
+                            },
+                            {
+                              "metaName": "io_ports",
+                              "metadata": [
+                                {
+                                  "metaName": "plns_intrsct_line_dir"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "ports": [
+                {
+                  "portName": "pln1_normal",
+                  "portDirection": "input"
+                },
+                {
+                  "portName": "pln2_normal",
+                  "portDirection": "input"
+                },
+                {
+                  "portName": "are_plns_parallel",
+                  "portDirection": "output"
+                },
+                {
+                  "portName": "plns_intrsct_line_dir",
+                  "portDirection": "output"
+                }
+              ],
+              "compoundNodes": [
+                {
+                  "nodeName": "cross",
+                  "nodeType": "Core::Math::cross",
+                  "metadata": [
+                    {
+                      "metaName": "DisplayMode",
+                      "metaType": "string",
+                      "metaValue": "2"
+                    },
+                    {
+                      "metaName": "LayoutPos",
+                      "metaType": "string",
+                      "metaValue": "-330 -146"
+                    },
+                    {
+                      "metaName": "zValue",
+                      "metaType": "string",
+                      "metaValue": "31.000000"
+                    }
+                  ]
+                },
+                {
+                  "nodeName": "normalize",
+                  "nodeType": "Core::Math::normalize",
+                  "metadata": [
+                    {
+                      "metaName": "DisplayMode",
+                      "metaType": "string",
+                      "metaValue": "0"
+                    },
+                    {
+                      "metaName": "LayoutPos",
+                      "metaType": "string",
+                      "metaValue": "-30 -116"
+                    },
+                    {
+                      "metaName": "zValue",
+                      "metaType": "string",
+                      "metaValue": "33.000000"
+                    }
+                  ]
+                },
+                {
+                  "nodeName": "length",
+                  "nodeType": "Core::Math::length",
+                  "metadata": [
+                    {
+                      "metaName": "DisplayMode",
+                      "metaType": "string",
+                      "metaValue": "2"
+                    },
+                    {
+                      "metaName": "LayoutPos",
+                      "metaType": "string",
+                      "metaValue": "-150 -386"
+                    },
+                    {
+                      "metaName": "zValue",
+                      "metaType": "string",
+                      "metaValue": "32.000000"
+                    }
+                  ]
+                },
+                {
+                  "nodeName": "almost_equal",
+                  "nodeType": "Core::Logic::almost_equal",
+                  "metadata": [
+                    {
+                      "metaName": "DisplayMode",
+                      "metaType": "string",
+                      "metaValue": "2"
+                    },
+                    {
+                      "metaName": "LayoutPos",
+                      "metaType": "string",
+                      "metaValue": "150 -416"
+                    },
+                    {
+                      "metaName": "zValue",
+                      "metaType": "string",
+                      "metaValue": "34.000000"
+                    }
+                  ]
+                }
+              ],
+              "connections": [
+                {
+                  "source": "cross.cross_product",
+                  "target": "normalize.value"
+                },
+                {
+                  "source": "cross.cross_product",
+                  "target": "length.vector"
+                },
+                {
+                  "source": "normalize.normalized",
+                  "target": ".plns_intrsct_line_dir"
+                },
+                {
+                  "source": "length.length",
+                  "target": "almost_equal.first"
+                },
+                {
+                  "source": "almost_equal.output",
+                  "target": ".are_plns_parallel"
+                },
+                {
+                  "source": ".pln1_normal",
+                  "target": "cross.first"
+                },
+                {
+                  "source": ".pln2_normal",
+                  "target": "cross.second"
+                }
+              ],
+              "values": [
+                {
+                  "valueName": "almost_equal.tolerance",
+                  "valueType": "float",
+                  "value": "9.99999997e-07f"
+                }
+              ],
+              "reservedNodeNames": [
+                {
+                  "name": "input"
+                },
+                {
+                  "name": "output"
+                },
+                {
+                  "name": "output1"
+                }
+              ]
+            }
+          ],
+          "compoundNodes": [
+            {
+              "nodeName": "cross",
+              "nodeType": "Core::Math::cross",
+              "metadata": [
+                {
+                  "metaName": "DisplayMode",
+                  "metaType": "string",
+                  "metaValue": "2"
+                },
+                {
+                  "metaName": "LayoutPos",
+                  "metaType": "string",
+                  "metaValue": "-278 -498"
+                },
+                {
+                  "metaName": "zValue",
+                  "metaType": "string",
+                  "metaValue": "32.000000"
+                }
+              ]
+            },
+            {
+              "nodeName": "cross1",
+              "nodeType": "Core::Math::cross",
+              "metadata": [
+                {
+                  "metaName": "DisplayMode",
+                  "metaType": "string",
+                  "metaValue": "2"
+                },
+                {
+                  "metaName": "LayoutPos",
+                  "metaType": "string",
+                  "metaValue": "-278 -228"
+                },
+                {
+                  "metaName": "zValue",
+                  "metaType": "string",
+                  "metaValue": "31.000000"
+                }
+              ]
+            },
+            {
+              "nodeName": "normalize2",
+              "nodeType": "Core::Math::normalize",
+              "metadata": [
+                {
+                  "metaName": "DisplayMode",
+                  "metaType": "string",
+                  "metaValue": "0"
+                },
+                {
+                  "metaName": "LayoutPos",
+                  "metaType": "string",
+                  "metaValue": "52 -438"
+                },
+                {
+                  "metaName": "zValue",
+                  "metaType": "string",
+                  "metaValue": "34.000000"
+                }
+              ]
+            },
+            {
+              "nodeName": "normalize3",
+              "nodeType": "Core::Math::normalize",
+              "metadata": [
+                {
+                  "metaName": "DisplayMode",
+                  "metaType": "string",
+                  "metaValue": "0"
+                },
+                {
+                  "metaName": "LayoutPos",
+                  "metaType": "string",
+                  "metaValue": "52 -198"
+                },
+                {
+                  "metaName": "zValue",
+                  "metaType": "string",
+                  "metaValue": "35.000000"
+                }
+              ]
+            },
+            {
+              "nodeName": "calc_plns_intrsct_line_dir__test_is_parallel",
+              "nodeType": "calc_plns_intrsct_line_dir__test_is_parallel",
+              "metadata": [
+                {
+                  "metaName": "DisplayMode",
+                  "metaType": "string",
+                  "metaValue": "2"
+                },
+                {
+                  "metaName": "LayoutPos",
+                  "metaType": "string",
+                  "metaValue": "442 -438"
+                },
+                {
+                  "metaName": "zValue",
+                  "metaType": "string",
+                  "metaValue": "38.000000"
+                }
+              ]
+            },
+            {
+              "nodeName": "normalize",
+              "nodeType": "Core::Math::normalize",
+              "metadata": [
+                {
+                  "metaName": "LayoutPos",
+                  "metaType": "string",
+                  "metaValue": "-608 -498"
+                },
+                {
+                  "metaName": "DisplayMode",
+                  "metaType": "string",
+                  "metaValue": "0"
+                },
+                {
+                  "metaName": "zValue",
+                  "metaType": "string",
+                  "metaValue": "47.000000"
+                }
+              ]
+            },
+            {
+              "nodeName": "normalize1",
+              "nodeType": "Core::Math::normalize",
+              "metadata": [
+                {
+                  "metaName": "DisplayMode",
+                  "metaType": "string",
+                  "metaValue": "0"
+                },
+                {
+                  "metaName": "LayoutPos",
+                  "metaType": "string",
+                  "metaValue": "-623 -144"
+                },
+                {
+                  "metaName": "zValue",
+                  "metaType": "string",
+                  "metaValue": "46.000000"
+                }
+              ]
+            }
+          ],
+          "connections": [
+            {
+              "source": "cross.cross_product",
+              "target": "normalize2.value"
+            },
+            {
+              "source": "cross1.cross_product",
+              "target": "normalize3.value"
+            },
+            {
+              "source": "normalize2.normalized",
+              "target": "calc_plns_intrsct_line_dir__test_is_parallel.pln1_normal"
+            },
+            {
+              "source": "normalize3.normalized",
+              "target": "calc_plns_intrsct_line_dir__test_is_parallel.pln2_normal"
+            },
+            {
+              "source": "calc_plns_intrsct_line_dir__test_is_parallel.are_plns_parallel",
+              "target": ".are_plns_parallel"
+            },
+            {
+              "source": "calc_plns_intrsct_line_dir__test_is_parallel.plns_intrsct_line_dir",
+              "target": ".plns_intrsct_line_dir"
+            },
+            {
+              "source": "normalize.normalized",
+              "target": "cross.first"
+            },
+            {
+              "source": "normalize1.normalized",
+              "target": "cross1.first"
+            },
+            {
+              "source": ".cam_to_seg1_ep1_in",
+              "target": "cross.second"
+            },
+            {
+              "source": ".cam_to_seg1_ep1_in",
+              "target": ".cam_to_seg1_ep1"
+            },
+            {
+              "source": ".cam_to_seg2_ep1_in",
+              "target": "cross1.second"
+            },
+            {
+              "source": ".cam_to_seg2_ep1_in",
+              "target": ".cam_to_seg2_ep1"
+            },
+            {
+              "source": ".seg1_ep1_in",
+              "target": ".seg1_ep1"
+            },
+            {
+              "source": ".seg1_ep2_in",
+              "target": ".seg1_ep2"
+            },
+            {
+              "source": ".seg2_ep1_in",
+              "target": ".seg2_ep1"
+            },
+            {
+              "source": ".seg2_ep2_in",
+              "target": ".seg2_ep2"
+            },
+            {
+              "source": ".seg1_ep1_to_ep2_in",
+              "target": "normalize.value"
+            },
+            {
+              "source": ".seg1_ep1_to_ep2_in",
+              "target": ".seg1_ep1_to_ep2"
+            },
+            {
+              "source": ".seg2_ep1_to_ep2_in",
+              "target": "normalize1.value"
+            },
+            {
+              "source": ".seg2_ep1_to_ep2_in",
+              "target": ".seg2_ep1_to_ep2"
+            }
+          ],
+          "values": [],
+          "reservedNodeNames": [
+            {
+              "name": "input"
+            },
+            {
+              "name": "input1"
+            },
+            {
+              "name": "input2"
+            },
+            {
+              "name": "input3"
+            },
+            {
+              "name": "output6"
+            },
+            {
+              "name": "output3"
+            },
+            {
+              "name": "output2"
+            },
+            {
+              "name": "output1"
+            },
+            {
+              "name": "output7"
+            }
+          ]
+        },
+        {
+          "name": "calc_t1_and_seg1_intrsct_pt",
+          "uriImported": "stream:/DreamEngineShape",
+          "metadata": [
+            {
+              "metaName": "io_nodes",
+              "metadata": [
+                {
+                  "metaName": "io_inodes",
+                  "metadata": [
+                    {
+                      "metaName": "input",
+                      "metadata": [
+                        {
+                          "metaName": "DisplayMode",
+                          "metaType": "string",
+                          "metaValue": "2"
+                        },
+                        {
+                          "metaName": "io_ports",
+                          "metadata": [
+                            {
+                              "metaName": "plns_intrsct_line_dir"
+                            }
+                          ]
+                        },
+                        {
+                          "metaName": "LayoutPos",
+                          "metaType": "string",
+                          "metaValue": "-317 358"
+                        },
+                        {
+                          "metaName": "zValue",
+                          "metaType": "string",
+                          "metaValue": "34.000000"
+                        }
+                      ]
+                    },
+                    {
+                      "metaName": "input1",
+                      "metadata": [
+                        {
+                          "metaName": "DisplayMode",
+                          "metaType": "string",
+                          "metaValue": "2"
+                        },
+                        {
+                          "metaName": "io_ports",
+                          "metadata": [
+                            {
+                              "metaName": "cam_to_seg1_ep1"
+                            }
+                          ]
+                        },
+                        {
+                          "metaName": "LayoutPos",
+                          "metaType": "string",
+                          "metaValue": "-317 178"
+                        },
+                        {
+                          "metaName": "zValue",
+                          "metaType": "string",
+                          "metaValue": "35.000000"
+                        }
+                      ]
+                    },
+                    {
+                      "metaName": "input2",
+                      "metadata": [
+                        {
+                          "metaName": "DisplayMode",
+                          "metaType": "string",
+                          "metaValue": "2"
+                        },
+                        {
+                          "metaName": "io_ports",
+                          "metadata": [
+                            {
+                              "metaName": "seg1_ep1_to_ep2"
+                            }
+                          ]
+                        },
+                        {
+                          "metaName": "LayoutPos",
+                          "metaType": "string",
+                          "metaValue": "-317 538"
+                        },
+                        {
+                          "metaName": "zValue",
+                          "metaType": "string",
+                          "metaValue": "33.000000"
+                        }
+                      ]
+                    },
+                    {
+                      "metaName": "input3",
+                      "metadata": [
+                        {
+                          "metaName": "DisplayMode",
+                          "metaType": "string",
+                          "metaValue": "2"
+                        },
+                        {
+                          "metaName": "io_ports",
+                          "metadata": [
+                            {
+                              "metaName": "are_plns_parallel"
+                            }
+                          ]
+                        },
+                        {
+                          "metaName": "LayoutPos",
+                          "metaType": "string",
+                          "metaValue": "-317 -212"
+                        },
+                        {
+                          "metaName": "zValue",
+                          "metaType": "string",
+                          "metaValue": "43.000000"
+                        }
+                      ]
+                    },
+                    {
+                      "metaName": "input4",
+                      "metadata": [
+                        {
+                          "metaName": "DisplayMode",
+                          "metaType": "string",
+                          "metaValue": "2"
+                        },
+                        {
+                          "metaName": "io_ports",
+                          "metadata": [
+                            {
+                              "metaName": "seg1_ep1"
+                            },
+                            {
+                              "metaName": "seg1_ep2"
+                            }
+                          ]
+                        },
+                        {
+                          "metaName": "LayoutPos",
+                          "metaType": "string",
+                          "metaValue": "-317 -32"
+                        },
+                        {
+                          "metaName": "zValue",
+                          "metaType": "string",
+                          "metaValue": "42.000000"
+                        }
+                      ]
+                    },
+                    {
+                      "metaName": "input5",
+                      "metadata": [
+                        {
+                          "metaName": "DisplayMode",
+                          "metaType": "string",
+                          "metaValue": "2"
+                        },
+                        {
+                          "metaName": "LayoutPos",
+                          "metaType": "string",
+                          "metaValue": "-317 -392"
+                        },
+                        {
+                          "metaName": "io_ports",
+                          "metadata": [
+                            {
+                              "metaName": "intrsct_t_epsilon"
+                            }
+                          ]
+                        },
+                        {
+                          "metaName": "zValue",
+                          "metaType": "string",
+                          "metaValue": "44.000000"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "metaName": "io_onodes",
+                  "metadata": [
+                    {
+                      "metaName": "output1",
+                      "metadata": [
+                        {
+                          "metaName": "DisplayMode",
+                          "metaType": "string",
+                          "metaValue": "2"
+                        },
+                        {
+                          "metaName": "io_ports",
+                          "metadata": [
+                            {
+                              "metaName": "is_t1_valid"
+                            }
+                          ]
+                        },
+                        {
+                          "metaName": "LayoutPos",
+                          "metaType": "string",
+                          "metaValue": "1903 -302"
+                        },
+                        {
+                          "metaName": "zValue",
+                          "metaType": "string",
+                          "metaValue": "47.000000"
+                        }
+                      ]
+                    },
+                    {
+                      "metaName": "output2",
+                      "metadata": [
+                        {
+                          "metaName": "DisplayMode",
+                          "metaType": "string",
+                          "metaValue": "2"
+                        },
+                        {
+                          "metaName": "io_ports",
+                          "metadata": [
+                            {
+                              "metaName": "seg1_intrsct_pt"
+                            }
+                          ]
+                        },
+                        {
+                          "metaName": "LayoutPos",
+                          "metaType": "string",
+                          "metaValue": "1903 -122"
+                        },
+                        {
+                          "metaName": "zValue",
+                          "metaType": "string",
+                          "metaValue": "46.000000"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "metaName": "_recentNode_",
+              "metaType": "string",
+              "metaValue": "BifrostGraph,Core::Math,dot"
+            },
+            {
+              "metaName": "ViewportRect",
+              "metaType": "string",
+              "metaValue": "-967.802 -901 3418.6 1963"
+            }
+          ],
+          "ports": [
+            {
+              "portName": "intrsct_t_epsilon",
+              "portDirection": "input",
+              "portType": "float"
+            },
+            {
+              "portName": "are_plns_parallel",
+              "portDirection": "input"
+            },
+            {
+              "portName": "cam_to_seg1_ep1",
+              "portDirection": "input"
+            },
+            {
+              "portName": "seg1_ep1_to_ep2",
+              "portDirection": "input"
+            },
+            {
+              "portName": "seg1_ep1",
+              "portDirection": "input"
+            },
+            {
+              "portName": "seg1_ep2",
+              "portDirection": "input"
+            },
+            {
+              "portName": "plns_intrsct_line_dir",
+              "portDirection": "input"
+            },
+            {
+              "portName": "seg1_intrsct_pt",
+              "portDirection": "output"
+            },
+            {
+              "portName": "is_t1_valid",
+              "portDirection": "output"
+            }
+          ],
+          "compounds": [
+            {
+              "name": "test_if_t_is_between_0_and_1",
+              "uriImported": "stream:/DreamEngineShape",
+              "metadata": [
+                {
+                  "metaName": "io_nodes",
+                  "metadata": [
+                    {
+                      "metaName": "io_inodes",
+                      "metadata": [
+                        {
+                          "metaName": "input",
+                          "metadata": [
+                            {
+                              "metaName": "DisplayMode",
+                              "metaType": "string",
+                              "metaValue": "2"
+                            },
+                            {
+                              "metaName": "io_ports",
+                              "metadata": [
+                                {
+                                  "metaName": "t_epsilon"
+                                },
+                                {
+                                  "metaName": "t"
+                                }
+                              ]
+                            },
+                            {
+                              "metaName": "LayoutPos",
+                              "metaType": "string",
+                              "metaValue": "-814.714 -117.817"
+                            },
+                            {
+                              "metaName": "zValue",
+                              "metaType": "string",
+                              "metaValue": "36.000000"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "metaName": "io_onodes",
+                      "metadata": [
+                        {
+                          "metaName": "output",
+                          "metadata": [
+                            {
+                              "metaName": "DisplayMode",
+                              "metaType": "string",
+                              "metaValue": "2"
+                            },
+                            {
+                              "metaName": "LayoutPos",
+                              "metaType": "string",
+                              "metaValue": "570 -206"
+                            },
+                            {
+                              "metaName": "io_ports",
+                              "metadata": [
+                                {
+                                  "metaName": "is_t1_valid"
+                                }
+                              ]
+                            },
+                            {
+                              "metaName": "zValue",
+                              "metaType": "string",
+                              "metaValue": "35.000000"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "metaName": "ViewportRect",
+                  "metaType": "string",
+                  "metaValue": "-1681.77 -1018 3176.53 1824"
+                },
+                {
+                  "metaName": "_recentNode_",
+                  "metaType": "string",
+                  "metaValue": "BifrostGraph,Core::Math,length_squared"
+                }
+              ],
+              "ports": [
+                {
+                  "portName": "t_epsilon",
+                  "portDirection": "input"
+                },
+                {
+                  "portName": "t",
+                  "portDirection": "input"
+                },
+                {
+                  "portName": "is_t1_valid",
+                  "portDirection": "output"
+                }
+              ],
+              "compoundNodes": [
+                {
+                  "nodeName": "and",
+                  "nodeType": "Core::Logic::and",
+                  "metadata": [
+                    {
+                      "metaName": "DisplayMode",
+                      "metaType": "string",
+                      "metaValue": "2"
+                    },
+                    {
+                      "metaName": "LayoutPos",
+                      "metaType": "string",
+                      "metaValue": "270 -206"
+                    },
+                    {
+                      "metaName": "zValue",
+                      "metaType": "string",
+                      "metaValue": "32.000000"
+                    }
+                  ]
+                },
+                {
+                  "nodeName": "less_or_equal",
+                  "nodeType": "Core::Logic::less_or_equal",
+                  "metadata": [
+                    {
+                      "metaName": "DisplayMode",
+                      "metaType": "string",
+                      "metaValue": "2"
+                    },
+                    {
+                      "metaName": "LayoutPos",
+                      "metaType": "string",
+                      "metaValue": "-120 -266"
+                    },
+                    {
+                      "metaName": "zValue",
+                      "metaType": "string",
+                      "metaValue": "33.000000"
+                    }
+                  ]
+                },
+                {
+                  "nodeName": "less_or_equal1",
+                  "nodeType": "Core::Logic::less_or_equal",
+                  "metadata": [
+                    {
+                      "metaName": "DisplayMode",
+                      "metaType": "string",
+                      "metaValue": "2"
+                    },
+                    {
+                      "metaName": "LayoutPos",
+                      "metaType": "string",
+                      "metaValue": "-120 -56"
+                    },
+                    {
+                      "metaName": "zValue",
+                      "metaType": "string",
+                      "metaValue": "31.000000"
+                    }
+                  ]
+                },
+                {
+                  "nodeName": "value1",
+                  "valueType": "float",
+                  "metadata": [
+                    {
+                      "metaName": "DisplayMode",
+                      "metaType": "string",
+                      "metaValue": "2"
+                    },
+                    {
+                      "metaName": "zValue",
+                      "metaType": "string",
+                      "metaValue": "40.000000"
+                    },
+                    {
+                      "metaName": "LayoutPos",
+                      "metaType": "string",
+                      "metaValue": "-572.206 36.4749"
+                    }
+                  ]
+                },
+                {
+                  "nodeName": "subtract",
+                  "nodeType": "Core::Math::subtract",
+                  "multiInPortNames": [
+                    "output1",
+                    "t_epsilon"
+                  ],
+                  "metadata": [
+                    {
+                      "metaName": "DisplayMode",
+                      "metaType": "string",
+                      "metaValue": "2"
+                    },
+                    {
+                      "metaName": "zValue",
+                      "metaType": "string",
+                      "metaValue": "38.000000"
+                    },
+                    {
+                      "metaName": "LayoutPos",
+                      "metaType": "string",
+                      "metaValue": "-345.487 164.339"
+                    }
+                  ]
+                }
+              ],
+              "connections": [
+                {
+                  "source": "and.output",
+                  "target": ".is_t1_valid"
+                },
+                {
+                  "source": "less_or_equal.output",
+                  "target": "and.first"
+                },
+                {
+                  "source": "less_or_equal1.output",
+                  "target": "and.second"
+                },
+                {
+                  "source": ".t",
+                  "target": "less_or_equal.second"
+                },
+                {
+                  "source": ".t",
+                  "target": "less_or_equal1.first"
+                },
+                {
+                  "source": ".t_epsilon",
+                  "target": "less_or_equal.first"
+                },
+                {
+                  "source": "value1.output",
+                  "target": "subtract.first.output1"
+                },
+                {
+                  "source": ".t_epsilon",
+                  "target": "subtract.first.t_epsilon"
+                },
+                {
+                  "source": "subtract.output",
+                  "target": "less_or_equal1.second"
+                }
+              ],
+              "values": [
+                {
+                  "valueName": "value1.value",
+                  "valueType": "float",
+                  "value": "1f"
+                }
+              ],
+              "reservedNodeNames": [
+                {
+                  "name": "input"
+                },
+                {
+                  "name": "output"
+                }
+              ]
+            }
+          ],
+          "compoundNodes": [
+            {
+              "nodeName": "cross1",
+              "nodeType": "Core::Math::cross",
+              "metadata": [
+                {
+                  "metaName": "DisplayMode",
+                  "metaType": "string",
+                  "metaValue": "2"
+                },
+                {
+                  "metaName": "LayoutPos",
+                  "metaType": "string",
+                  "metaValue": "73 448"
+                },
+                {
+                  "metaName": "zValue",
+                  "metaType": "string",
+                  "metaValue": "31.000000"
+                }
+              ]
+            },
+            {
+              "nodeName": "dot",
+              "nodeType": "Core::Math::dot",
+              "metadata": [
+                {
+                  "metaName": "DisplayMode",
+                  "metaType": "string",
+                  "metaValue": "2"
+                },
+                {
+                  "metaName": "LayoutPos",
+                  "metaType": "string",
+                  "metaValue": "433 298"
+                },
+                {
+                  "metaName": "zValue",
+                  "metaType": "string",
+                  "metaValue": "37.000000"
+                }
+              ]
+            },
+            {
+              "nodeName": "length_squared",
+              "nodeType": "Core::Math::length_squared",
+              "metadata": [
+                {
+                  "metaName": "DisplayMode",
+                  "metaType": "string",
+                  "metaValue": "0"
+                },
+                {
+                  "metaName": "LayoutPos",
+                  "metaType": "string",
+                  "metaValue": "433 508"
+                },
+                {
+                  "metaName": "zValue",
+                  "metaType": "string",
+                  "metaValue": "36.000000"
+                }
+              ]
+            },
+            {
+              "nodeName": "divide__for_t",
+              "nodeType": "Core::Math::divide",
+              "multiInPortNames": [
+                "dot_product",
+                "length_squared"
+              ],
+              "metadata": [
+                {
+                  "metaName": "DisplayMode",
+                  "metaType": "string",
+                  "metaValue": "2"
+                },
+                {
+                  "metaName": "LayoutPos",
+                  "metaType": "string",
+                  "metaValue": "823 358"
+                },
+                {
+                  "metaName": "zValue",
+                  "metaType": "string",
+                  "metaValue": "38.000000"
+                }
+              ]
+            },
+            {
+              "nodeName": "cross",
+              "nodeType": "Core::Math::cross",
+              "metadata": [
+                {
+                  "metaName": "DisplayMode",
+                  "metaType": "string",
+                  "metaValue": "2"
+                },
+                {
+                  "metaName": "LayoutPos",
+                  "metaType": "string",
+                  "metaValue": "73 238"
+                },
+                {
+                  "metaName": "zValue",
+                  "metaType": "string",
+                  "metaValue": "32.000000"
+                }
+              ]
+            },
+            {
+              "nodeName": "value",
+              "valueType": "float",
+              "metadata": [
+                {
+                  "metaName": "DisplayMode",
+                  "metaType": "string",
+                  "metaValue": "0"
+                },
+                {
+                  "metaName": "LayoutPos",
+                  "metaType": "string",
+                  "metaValue": "523 -92"
+                },
+                {
+                  "metaName": "zValue",
+                  "metaType": "string",
+                  "metaValue": "39.000000"
+                }
+              ]
+            },
+            {
+              "nodeName": "if",
+              "nodeType": "Core::Logic::if",
+              "metadata": [
+                {
+                  "metaName": "DisplayMode",
+                  "metaType": "string",
+                  "metaValue": "2"
+                },
+                {
+                  "metaName": "LayoutPos",
+                  "metaType": "string",
+                  "metaValue": "883 -182"
+                },
+                {
+                  "metaName": "zValue",
+                  "metaType": "string",
+                  "metaValue": "40.000000"
+                }
+              ]
+            },
+            {
+              "nodeName": "test_if_t_is_between_0_and_1",
+              "nodeType": "test_if_t_is_between_0_and_1",
+              "metadata": [
+                {
+                  "metaName": "DisplayMode",
+                  "metaType": "string",
+                  "metaValue": "2"
+                },
+                {
+                  "metaName": "LayoutPos",
+                  "metaType": "string",
+                  "metaValue": "1213 -302"
+                },
+                {
+                  "metaName": "zValue",
+                  "metaType": "string",
+                  "metaValue": "48.000000"
+                }
+              ]
+            },
+            {
+              "nodeName": "lerp",
+              "nodeType": "Core::Math::lerp",
+              "metadata": [
+                {
+                  "metaName": "DisplayMode",
+                  "metaType": "string",
+                  "metaValue": "2"
+                },
+                {
+                  "metaName": "LayoutPos",
+                  "metaType": "string",
+                  "metaValue": "1033 28"
+                },
+                {
+                  "metaName": "zValue",
+                  "metaType": "string",
+                  "metaValue": "41.000000"
+                }
+              ]
+            },
+            {
+              "nodeName": "if1",
+              "nodeType": "Core::Logic::if",
+              "metadata": [
+                {
+                  "metaName": "DisplayMode",
+                  "metaType": "string",
+                  "metaValue": "2"
+                },
+                {
+                  "metaName": "LayoutPos",
+                  "metaType": "string",
+                  "metaValue": "1603 -182"
+                },
+                {
+                  "metaName": "zValue",
+                  "metaType": "string",
+                  "metaValue": "45.000000"
+                }
+              ]
+            }
+          ],
+          "connections": [
+            {
+              "source": "cross1.cross_product",
+              "target": "length_squared.vector"
+            },
+            {
+              "source": "cross1.cross_product",
+              "target": "dot.second"
+            },
+            {
+              "source": "dot.dot_product",
+              "target": "divide__for_t.first.dot_product"
+            },
+            {
+              "source": "length_squared.length_squared",
+              "target": "divide__for_t.first.length_squared"
+            },
+            {
+              "source": "divide__for_t.output",
+              "target": "lerp.fraction"
+            },
+            {
+              "source": "divide__for_t.output",
+              "target": "if.false_case"
+            },
+            {
+              "source": "cross.cross_product",
+              "target": "dot.first"
+            },
+            {
+              "source": "value.output",
+              "target": "if.true_case"
+            },
+            {
+              "source": "if.output",
+              "target": "test_if_t_is_between_0_and_1.t"
+            },
+            {
+              "source": "test_if_t_is_between_0_and_1.is_t1_valid",
+              "target": "if1.condition"
+            },
+            {
+              "source": "test_if_t_is_between_0_and_1.is_t1_valid",
+              "target": ".is_t1_valid"
+            },
+            {
+              "source": "lerp.interpolated",
+              "target": "if1.true_case"
+            },
+            {
+              "source": "if1.output",
+              "target": ".seg1_intrsct_pt"
+            },
+            {
+              "source": ".are_plns_parallel",
+              "target": "if.condition"
+            },
+            {
+              "source": ".cam_to_seg1_ep1",
+              "target": "cross.first"
+            },
+            {
+              "source": ".seg1_ep1_to_ep2",
+              "target": "cross1.second"
+            },
+            {
+              "source": ".seg1_ep1",
+              "target": "lerp.first"
+            },
+            {
+              "source": ".seg1_ep2",
+              "target": "lerp.second"
+            },
+            {
+              "source": ".plns_intrsct_line_dir",
+              "target": "cross1.first"
+            },
+            {
+              "source": ".plns_intrsct_line_dir",
+              "target": "cross.second"
+            },
+            {
+              "source": ".intrsct_t_epsilon",
+              "target": "test_if_t_is_between_0_and_1.t_epsilon"
+            }
+          ],
+          "values": [
+            {
+              "valueName": "value.value",
+              "valueType": "float",
+              "value": "-1f"
+            },
+            {
+              "valueName": "test_if_t_is_between_0_and_1.t",
+              "valueType": "float",
+              "value": "0f"
+            }
+          ],
+          "reservedNodeNames": [
+            {
+              "name": "input"
+            },
+            {
+              "name": "input1"
+            },
+            {
+              "name": "input2"
+            },
+            {
+              "name": "input3"
+            },
+            {
+              "name": "input4"
+            },
+            {
+              "name": "output1"
+            },
+            {
+              "name": "output2"
+            },
+            {
+              "name": "input5"
+            }
+          ]
+        },
+        {
+          "name": "calc_vectors",
+          "uriImported": "stream:/DreamEngineShape",
+          "metadata": [
+            {
+              "metaName": "_recentNode_",
+              "metaType": "string",
+              "metaValue": "BifrostGraph,Core::Math,lerp"
+            },
+            {
+              "metaName": "ViewportRect",
+              "metaType": "string",
+              "metaValue": "-1595 -1060.02 3160 1951.04"
+            },
+            {
+              "metaName": "io_nodes",
+              "metadata": [
+                {
+                  "metaName": "io_inodes",
+                  "metadata": [
+                    {
+                      "metaName": "input",
+                      "metadata": [
+                        {
+                          "metaName": "DisplayMode",
+                          "metaType": "string",
+                          "metaValue": "2"
+                        },
+                        {
+                          "metaName": "LayoutPos",
+                          "metaType": "string",
+                          "metaValue": "-548 42"
+                        },
+                        {
+                          "metaName": "zValue",
+                          "metaType": "string",
+                          "metaValue": "40.000000"
+                        },
+                        {
+                          "metaName": "io_ports",
+                          "metadata": [
+                            {
+                              "metaName": "seg2_ep2_in"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "metaName": "input1",
+                      "metadata": [
+                        {
+                          "metaName": "DisplayMode",
+                          "metaType": "string",
+                          "metaValue": "2"
+                        },
+                        {
+                          "metaName": "LayoutPos",
+                          "metaType": "string",
+                          "metaValue": "-548 -678"
+                        },
+                        {
+                          "metaName": "zValue",
+                          "metaType": "string",
+                          "metaValue": "34.000000"
+                        },
+                        {
+                          "metaName": "io_ports",
+                          "metadata": [
+                            {
+                              "metaName": "seg1_ep1_in"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "metaName": "input2",
+                      "metadata": [
+                        {
+                          "metaName": "DisplayMode",
+                          "metaType": "string",
+                          "metaValue": "2"
+                        },
+                        {
+                          "metaName": "LayoutPos",
+                          "metaType": "string",
+                          "metaValue": "-548 -198"
+                        },
+                        {
+                          "metaName": "zValue",
+                          "metaType": "string",
+                          "metaValue": "36.000000"
+                        },
+                        {
+                          "metaName": "io_ports",
+                          "metadata": [
+                            {
+                              "metaName": "seg2_ep1_in"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "metaName": "input3",
+                      "metadata": [
+                        {
+                          "metaName": "DisplayMode",
+                          "metaType": "string",
+                          "metaValue": "2"
+                        },
+                        {
+                          "metaName": "LayoutPos",
+                          "metaType": "string",
+                          "metaValue": "-548 -468"
+                        },
+                        {
+                          "metaName": "zValue",
+                          "metaType": "string",
+                          "metaValue": "33.000000"
+                        },
+                        {
+                          "metaName": "io_ports",
+                          "metadata": [
+                            {
+                              "metaName": "cam_postion"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "metaName": "input4",
+                      "metadata": [
+                        {
+                          "metaName": "DisplayMode",
+                          "metaType": "string",
+                          "metaValue": "2"
+                        },
+                        {
+                          "metaName": "LayoutPos",
+                          "metaType": "string",
+                          "metaValue": "-548 -918"
+                        },
+                        {
+                          "metaName": "zValue",
+                          "metaType": "string",
+                          "metaValue": "35.000000"
+                        },
+                        {
+                          "metaName": "io_ports",
+                          "metadata": [
+                            {
+                              "metaName": "seg1_ep2_in"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "metaName": "io_onodes",
+                  "metadata": [
+                    {
+                      "metaName": "output1",
+                      "metadata": [
+                        {
+                          "metaName": "DisplayMode",
+                          "metaType": "string",
+                          "metaValue": "2"
+                        },
+                        {
+                          "metaName": "LayoutPos",
+                          "metaType": "string",
+                          "metaValue": "322 -468"
+                        },
+                        {
+                          "metaName": "zValue",
+                          "metaType": "string",
+                          "metaValue": "39.000000"
+                        },
+                        {
+                          "metaName": "io_ports",
+                          "metadata": [
+                            {
+                              "metaName": "cam_to_seg1_ep1"
+                            },
+                            {
+                              "metaName": "cam_to_seg2_ep1"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "metaName": "output3",
+                      "metadata": [
+                        {
+                          "metaName": "DisplayMode",
+                          "metaType": "string",
+                          "metaValue": "2"
+                        },
+                        {
+                          "metaName": "LayoutPos",
+                          "metaType": "string",
+                          "metaValue": "322 -228"
+                        },
+                        {
+                          "metaName": "zValue",
+                          "metaType": "string",
+                          "metaValue": "43.000000"
+                        },
+                        {
+                          "metaName": "io_ports",
+                          "metadata": [
+                            {
+                              "metaName": "seg2_ep1_to_ep2"
+                            },
+                            {
+                              "metaName": "seg2_ep1"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "metaName": "output5",
+                      "metadata": [
+                        {
+                          "metaName": "DisplayMode",
+                          "metaType": "string",
+                          "metaValue": "2"
+                        },
+                        {
+                          "metaName": "LayoutPos",
+                          "metaType": "string",
+                          "metaValue": "322 42"
+                        },
+                        {
+                          "metaName": "zValue",
+                          "metaType": "string",
+                          "metaValue": "44.000000"
+                        },
+                        {
+                          "metaName": "io_ports",
+                          "metadata": [
+                            {
+                              "metaName": "seg2_ep2"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "metaName": "output6",
+                      "metadata": [
+                        {
+                          "metaName": "DisplayMode",
+                          "metaType": "string",
+                          "metaValue": "2"
+                        },
+                        {
+                          "metaName": "LayoutPos",
+                          "metaType": "string",
+                          "metaValue": "322 -708"
+                        },
+                        {
+                          "metaName": "zValue",
+                          "metaType": "string",
+                          "metaValue": "41.000000"
+                        },
+                        {
+                          "metaName": "io_ports",
+                          "metadata": [
+                            {
+                              "metaName": "seg1_ep1_to_ep2"
+                            },
+                            {
+                              "metaName": "seg1_ep1"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "metaName": "output",
+                      "metadata": [
+                        {
+                          "metaName": "DisplayMode",
+                          "metaType": "string",
+                          "metaValue": "2"
+                        },
+                        {
+                          "metaName": "LayoutPos",
+                          "metaType": "string",
+                          "metaValue": "322 -918"
+                        },
+                        {
+                          "metaName": "zValue",
+                          "metaType": "string",
+                          "metaValue": "42.000000"
+                        },
+                        {
+                          "metaName": "io_ports",
+                          "metadata": [
+                            {
+                              "metaName": "seg1_ep2"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "ports": [
+            {
+              "portName": "cam_postion",
+              "portDirection": "input",
+              "portType": "Math::float3"
+            },
+            {
+              "portName": "seg1_ep1_in",
+              "portDirection": "input",
+              "portType": "Math::float3"
+            },
+            {
+              "portName": "seg1_ep2_in",
+              "portDirection": "input",
+              "portType": "Math::float3"
+            },
+            {
+              "portName": "seg2_ep1_in",
+              "portDirection": "input",
+              "portType": "Math::float3"
+            },
+            {
+              "portName": "seg2_ep2_in",
+              "portDirection": "input",
+              "portType": "Math::float3"
+            },
+            {
+              "portName": "cam_to_seg1_ep1",
+              "portDirection": "output"
+            },
+            {
+              "portName": "cam_to_seg2_ep1",
+              "portDirection": "output"
+            },
+            {
+              "portName": "seg1_ep1_to_ep2",
+              "portDirection": "output"
+            },
+            {
+              "portName": "seg2_ep1_to_ep2",
+              "portDirection": "output"
+            },
+            {
+              "portName": "seg1_ep1",
+              "portDirection": "output"
+            },
+            {
+              "portName": "seg1_ep2",
+              "portDirection": "output"
+            },
+            {
+              "portName": "seg2_ep1",
+              "portDirection": "output"
+            },
+            {
+              "portName": "seg2_ep2",
+              "portDirection": "output"
+            }
+          ],
+          "compoundNodes": [
+            {
+              "nodeName": "subtract",
+              "nodeType": "Core::Math::subtract",
+              "multiInPortNames": [
+                "seg1_ep2",
+                "seg1_ep1"
+              ],
+              "metadata": [
+                {
+                  "metaName": "DisplayMode",
+                  "metaType": "string",
+                  "metaValue": "2"
+                },
+                {
+                  "metaName": "LayoutPos",
+                  "metaType": "string",
+                  "metaValue": "-98 -828"
+                },
+                {
+                  "metaName": "zValue",
+                  "metaType": "string",
+                  "metaValue": "31.000000"
+                }
+              ]
+            },
+            {
+              "nodeName": "subtract1",
+              "nodeType": "Core::Math::subtract",
+              "multiInPortNames": [
+                "seg2_ep1",
+                "cam"
+              ],
+              "metadata": [
+                {
+                  "metaName": "DisplayMode",
+                  "metaType": "string",
+                  "metaValue": "2"
+                },
+                {
+                  "metaName": "LayoutPos",
+                  "metaType": "string",
+                  "metaValue": "-98 -348"
+                },
+                {
+                  "metaName": "zValue",
+                  "metaType": "string",
+                  "metaValue": "38.000000"
+                }
+              ]
+            },
+            {
+              "nodeName": "subtract2",
+              "nodeType": "Core::Math::subtract",
+              "multiInPortNames": [
+                "seg1_ep1",
+                "cam"
+              ],
+              "metadata": [
+                {
+                  "metaName": "DisplayMode",
+                  "metaType": "string",
+                  "metaValue": "2"
+                },
+                {
+                  "metaName": "LayoutPos",
+                  "metaType": "string",
+                  "metaValue": "-98 -588"
+                },
+                {
+                  "metaName": "zValue",
+                  "metaType": "string",
+                  "metaValue": "32.000000"
+                }
+              ]
+            },
+            {
+              "nodeName": "subtract8",
+              "nodeType": "Core::Math::subtract",
+              "multiInPortNames": [
+                "seg2_ep2",
+                "seg2_ep1"
+              ],
+              "metadata": [
+                {
+                  "metaName": "DisplayMode",
+                  "metaType": "string",
+                  "metaValue": "2"
+                },
+                {
+                  "metaName": "LayoutPos",
+                  "metaType": "string",
+                  "metaValue": "-98 -108"
+                },
+                {
+                  "metaName": "zValue",
+                  "metaType": "string",
+                  "metaValue": "37.000000"
+                }
+              ]
+            }
+          ],
+          "connections": [
+            {
+              "source": "subtract.output",
+              "target": ".seg1_ep1_to_ep2"
+            },
+            {
+              "source": "subtract1.output",
+              "target": ".cam_to_seg2_ep1"
+            },
+            {
+              "source": "subtract2.output",
+              "target": ".cam_to_seg1_ep1"
+            },
+            {
+              "source": "subtract8.output",
+              "target": ".seg2_ep1_to_ep2"
+            },
+            {
+              "source": ".cam_postion",
+              "target": "subtract1.first.cam"
+            },
+            {
+              "source": ".cam_postion",
+              "target": "subtract2.first.cam"
+            },
+            {
+              "source": ".seg1_ep1_in",
+              "target": "subtract2.first.seg1_ep1"
+            },
+            {
+              "source": ".seg1_ep1_in",
+              "target": "subtract.first.seg1_ep1"
+            },
+            {
+              "source": ".seg1_ep1_in",
+              "target": ".seg1_ep1"
+            },
+            {
+              "source": ".seg1_ep2_in",
+              "target": "subtract.first.seg1_ep2"
+            },
+            {
+              "source": ".seg1_ep2_in",
+              "target": ".seg1_ep2"
+            },
+            {
+              "source": ".seg2_ep1_in",
+              "target": "subtract1.first.seg2_ep1"
+            },
+            {
+              "source": ".seg2_ep1_in",
+              "target": "subtract8.first.seg2_ep1"
+            },
+            {
+              "source": ".seg2_ep1_in",
+              "target": ".seg2_ep1"
+            },
+            {
+              "source": ".seg2_ep2_in",
+              "target": "subtract8.first.seg2_ep2"
+            },
+            {
+              "source": ".seg2_ep2_in",
+              "target": ".seg2_ep2"
+            }
+          ],
+          "values": [],
+          "reservedNodeNames": [
+            {
+              "name": "input"
+            },
+            {
+              "name": "input1"
+            },
+            {
+              "name": "input2"
+            },
+            {
+              "name": "input3"
+            },
+            {
+              "name": "input4"
+            },
+            {
+              "name": "output1"
+            },
+            {
+              "name": "output3"
+            },
+            {
+              "name": "output5"
+            },
+            {
+              "name": "output6"
+            },
+            {
+              "name": "output"
+            }
+          ]
+        },
+        {
+          "name": "calc_t2_and_seg2_intrsct_pt",
+          "uriImported": "stream:/DreamEngineShape",
+          "metadata": [
+            {
+              "metaName": "_recentNode_",
+              "metaType": "string",
+              "metaValue": "BifrostGraph,Core::Math,dot"
+            },
+            {
+              "metaName": "ViewportRect",
+              "metaType": "string",
+              "metaValue": "-708.679 -1002.83 3207.82 1980.56"
+            },
+            {
+              "metaName": "io_nodes",
+              "metadata": [
+                {
+                  "metaName": "io_inodes",
+                  "metadata": [
+                    {
+                      "metaName": "input",
+                      "metadata": [
+                        {
+                          "metaName": "DisplayMode",
+                          "metaType": "string",
+                          "metaValue": "2"
+                        },
+                        {
+                          "metaName": "LayoutPos",
+                          "metaType": "string",
+                          "metaValue": "-338 342"
+                        },
+                        {
+                          "metaName": "zValue",
+                          "metaType": "string",
+                          "metaValue": "34.000000"
+                        },
+                        {
+                          "metaName": "io_ports",
+                          "metadata": [
+                            {
+                              "metaName": "plns_intrsct_line_dir"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "metaName": "input1",
+                      "metadata": [
+                        {
+                          "metaName": "DisplayMode",
+                          "metaType": "string",
+                          "metaValue": "2"
+                        },
+                        {
+                          "metaName": "LayoutPos",
+                          "metaType": "string",
+                          "metaValue": "-338 162"
+                        },
+                        {
+                          "metaName": "zValue",
+                          "metaType": "string",
+                          "metaValue": "35.000000"
+                        },
+                        {
+                          "metaName": "io_ports",
+                          "metadata": [
+                            {
+                              "metaName": "cam_to_seg2_ep1"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "metaName": "input2",
+                      "metadata": [
+                        {
+                          "metaName": "DisplayMode",
+                          "metaType": "string",
+                          "metaValue": "2"
+                        },
+                        {
+                          "metaName": "LayoutPos",
+                          "metaType": "string",
+                          "metaValue": "-338 522"
+                        },
+                        {
+                          "metaName": "zValue",
+                          "metaType": "string",
+                          "metaValue": "33.000000"
+                        },
+                        {
+                          "metaName": "io_ports",
+                          "metadata": [
+                            {
+                              "metaName": "seg2_ep1_to_ep2"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "metaName": "input3",
+                      "metadata": [
+                        {
+                          "metaName": "DisplayMode",
+                          "metaType": "string",
+                          "metaValue": "2"
+                        },
+                        {
+                          "metaName": "LayoutPos",
+                          "metaType": "string",
+                          "metaValue": "-338 -228"
+                        },
+                        {
+                          "metaName": "zValue",
+                          "metaType": "string",
+                          "metaValue": "40.000000"
+                        },
+                        {
+                          "metaName": "io_ports",
+                          "metadata": [
+                            {
+                              "metaName": "is_t1_valid"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "metaName": "input4",
+                      "metadata": [
+                        {
+                          "metaName": "DisplayMode",
+                          "metaType": "string",
+                          "metaValue": "2"
+                        },
+                        {
+                          "metaName": "LayoutPos",
+                          "metaType": "string",
+                          "metaValue": "-338 -48"
+                        },
+                        {
+                          "metaName": "zValue",
+                          "metaType": "string",
+                          "metaValue": "39.000000"
+                        },
+                        {
+                          "metaName": "io_ports",
+                          "metadata": [
+                            {
+                              "metaName": "seg2_ep1"
+                            },
+                            {
+                              "metaName": "seg2_ep2"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "metaName": "io_onodes",
+                  "metadata": [
+                    {
+                      "metaName": "output1",
+                      "metadata": [
+                        {
+                          "metaName": "DisplayMode",
+                          "metaType": "string",
+                          "metaValue": "2"
+                        },
+                        {
+                          "metaName": "LayoutPos",
+                          "metaType": "string",
+                          "metaValue": "1972 -198"
+                        },
+                        {
+                          "metaName": "zValue",
+                          "metaType": "string",
+                          "metaValue": "46.000000"
+                        },
+                        {
+                          "metaName": "io_ports",
+                          "metadata": [
+                            {
+                              "metaName": "is_t1_and_t2_valid"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "metaName": "output2",
+                      "metadata": [
+                        {
+                          "metaName": "DisplayMode",
+                          "metaType": "string",
+                          "metaValue": "2"
+                        },
+                        {
+                          "metaName": "LayoutPos",
+                          "metaType": "string",
+                          "metaValue": "1972 -18"
+                        },
+                        {
+                          "metaName": "zValue",
+                          "metaType": "string",
+                          "metaValue": "48.000000"
+                        },
+                        {
+                          "metaName": "io_ports",
+                          "metadata": [
+                            {
+                              "metaName": "seg2_intrsct_pt"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "ports": [
+            {
+              "portName": "is_t1_valid",
+              "portDirection": "input"
+            },
+            {
+              "portName": "plns_intrsct_line_dir",
+              "portDirection": "input"
+            },
+            {
+              "portName": "cam_to_seg2_ep1",
+              "portDirection": "input"
+            },
+            {
+              "portName": "seg2_ep1_to_ep2",
+              "portDirection": "input"
+            },
+            {
+              "portName": "seg2_ep1",
+              "portDirection": "input"
+            },
+            {
+              "portName": "seg2_ep2",
+              "portDirection": "input"
+            },
+            {
+              "portName": "seg2_intrsct_pt",
+              "portDirection": "output"
+            },
+            {
+              "portName": "is_t1_and_t2_valid",
+              "portDirection": "output"
+            }
+          ],
+          "compounds": [
+            {
+              "name": "test_if_t_is_between_0_and_1",
+              "uriImported": "stream:/DreamEngineShape",
+              "metadata": [
+                {
+                  "metaName": "ViewportRect",
+                  "metaType": "string",
+                  "metaValue": "-1238.73 -688.999 2224.18 1373.25"
+                },
+                {
+                  "metaName": "io_nodes",
+                  "metadata": [
+                    {
+                      "metaName": "io_inodes",
+                      "metadata": [
+                        {
+                          "metaName": "input",
+                          "metadata": [
+                            {
+                              "metaName": "DisplayMode",
+                              "metaType": "string",
+                              "metaValue": "2"
+                            },
+                            {
+                              "metaName": "LayoutPos",
+                              "metaType": "string",
+                              "metaValue": "-720 -116"
+                            },
+                            {
+                              "metaName": "zValue",
+                              "metaType": "string",
+                              "metaValue": "36.000000"
+                            },
+                            {
+                              "metaName": "io_ports",
+                              "metadata": [
+                                {
+                                  "metaName": "t"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "metaName": "io_onodes",
+                      "metadata": [
+                        {
+                          "metaName": "output",
+                          "metadata": [
+                            {
+                              "metaName": "DisplayMode",
+                              "metaType": "string",
+                              "metaValue": "2"
+                            },
+                            {
+                              "metaName": "LayoutPos",
+                              "metaType": "string",
+                              "metaValue": "570 -206"
+                            },
+                            {
+                              "metaName": "zValue",
+                              "metaType": "string",
+                              "metaValue": "37.000000"
+                            },
+                            {
+                              "metaName": "io_ports",
+                              "metadata": [
+                                {
+                                  "metaName": "is_t2_valid"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "ports": [
+                {
+                  "portName": "t",
+                  "portDirection": "input"
+                },
+                {
+                  "portName": "is_t2_valid",
+                  "portDirection": "output"
+                }
+              ],
+              "compoundNodes": [
+                {
+                  "nodeName": "and",
+                  "nodeType": "Core::Logic::and",
+                  "metadata": [
+                    {
+                      "metaName": "DisplayMode",
+                      "metaType": "string",
+                      "metaValue": "2"
+                    },
+                    {
+                      "metaName": "LayoutPos",
+                      "metaType": "string",
+                      "metaValue": "270 -206"
+                    },
+                    {
+                      "metaName": "zValue",
+                      "metaType": "string",
+                      "metaValue": "32.000000"
+                    }
+                  ]
+                },
+                {
+                  "nodeName": "less_or_equal",
+                  "nodeType": "Core::Logic::less_or_equal",
+                  "metadata": [
+                    {
+                      "metaName": "DisplayMode",
+                      "metaType": "string",
+                      "metaValue": "2"
+                    },
+                    {
+                      "metaName": "LayoutPos",
+                      "metaType": "string",
+                      "metaValue": "-120 -266"
+                    },
+                    {
+                      "metaName": "zValue",
+                      "metaType": "string",
+                      "metaValue": "33.000000"
+                    }
+                  ]
+                },
+                {
+                  "nodeName": "less_or_equal1",
+                  "nodeType": "Core::Logic::less_or_equal",
+                  "metadata": [
+                    {
+                      "metaName": "DisplayMode",
+                      "metaType": "string",
+                      "metaValue": "2"
+                    },
+                    {
+                      "metaName": "LayoutPos",
+                      "metaType": "string",
+                      "metaValue": "-120 -56"
+                    },
+                    {
+                      "metaName": "zValue",
+                      "metaType": "string",
+                      "metaValue": "31.000000"
+                    }
+                  ]
+                },
+                {
+                  "nodeName": "value",
+                  "valueType": "float",
+                  "metadata": [
+                    {
+                      "metaName": "DisplayMode",
+                      "metaType": "string",
+                      "metaValue": "0"
+                    },
+                    {
+                      "metaName": "LayoutPos",
+                      "metaType": "string",
+                      "metaValue": "-420 -236"
+                    },
+                    {
+                      "metaName": "zValue",
+                      "metaType": "string",
+                      "metaValue": "35.000000"
+                    }
+                  ]
+                },
+                {
+                  "nodeName": "value1",
+                  "valueType": "float",
+                  "metadata": [
+                    {
+                      "metaName": "DisplayMode",
+                      "metaType": "string",
+                      "metaValue": "0"
+                    },
+                    {
+                      "metaName": "LayoutPos",
+                      "metaType": "string",
+                      "metaValue": "-420 34"
+                    },
+                    {
+                      "metaName": "zValue",
+                      "metaType": "string",
+                      "metaValue": "34.000000"
+                    }
+                  ]
+                }
+              ],
+              "connections": [
+                {
+                  "source": "and.output",
+                  "target": ".is_t2_valid"
+                },
+                {
+                  "source": "less_or_equal.output",
+                  "target": "and.first"
+                },
+                {
+                  "source": "less_or_equal1.output",
+                  "target": "and.second"
+                },
+                {
+                  "source": "value.output",
+                  "target": "less_or_equal.first"
+                },
+                {
+                  "source": "value1.output",
+                  "target": "less_or_equal1.second"
+                },
+                {
+                  "source": ".t",
+                  "target": "less_or_equal.second"
+                },
+                {
+                  "source": ".t",
+                  "target": "less_or_equal1.first"
+                }
+              ],
+              "values": [
+                {
+                  "valueName": "value.value",
+                  "valueType": "float",
+                  "value": "0f"
+                },
+                {
+                  "valueName": "value1.value",
+                  "valueType": "float",
+                  "value": "1f"
+                }
+              ],
+              "reservedNodeNames": [
+                {
+                  "name": "input"
+                },
+                {
+                  "name": "output"
+                }
+              ]
+            }
+          ],
+          "compoundNodes": [
+            {
+              "nodeName": "cross1",
+              "nodeType": "Core::Math::cross",
+              "metadata": [
+                {
+                  "metaName": "DisplayMode",
+                  "metaType": "string",
+                  "metaValue": "2"
+                },
+                {
+                  "metaName": "LayoutPos",
+                  "metaType": "string",
+                  "metaValue": "52 432"
+                },
+                {
+                  "metaName": "zValue",
+                  "metaType": "string",
+                  "metaValue": "31.000000"
+                }
+              ]
+            },
+            {
+              "nodeName": "dot",
+              "nodeType": "Core::Math::dot",
+              "metadata": [
+                {
+                  "metaName": "DisplayMode",
+                  "metaType": "string",
+                  "metaValue": "2"
+                },
+                {
+                  "metaName": "LayoutPos",
+                  "metaType": "string",
+                  "metaValue": "412 282"
+                },
+                {
+                  "metaName": "zValue",
+                  "metaType": "string",
+                  "metaValue": "37.000000"
+                }
+              ]
+            },
+            {
+              "nodeName": "length_squared",
+              "nodeType": "Core::Math::length_squared",
+              "metadata": [
+                {
+                  "metaName": "DisplayMode",
+                  "metaType": "string",
+                  "metaValue": "0"
+                },
+                {
+                  "metaName": "LayoutPos",
+                  "metaType": "string",
+                  "metaValue": "412 492"
+                },
+                {
+                  "metaName": "zValue",
+                  "metaType": "string",
+                  "metaValue": "36.000000"
+                }
+              ]
+            },
+            {
+              "nodeName": "divide__for_t",
+              "nodeType": "Core::Math::divide",
+              "multiInPortNames": [
+                "dot_product",
+                "length_squared"
+              ],
+              "metadata": [
+                {
+                  "metaName": "DisplayMode",
+                  "metaType": "string",
+                  "metaValue": "2"
+                },
+                {
+                  "metaName": "LayoutPos",
+                  "metaType": "string",
+                  "metaValue": "802 342"
+                },
+                {
+                  "metaName": "zValue",
+                  "metaType": "string",
+                  "metaValue": "38.000000"
+                }
+              ]
+            },
+            {
+              "nodeName": "cross",
+              "nodeType": "Core::Math::cross",
+              "metadata": [
+                {
+                  "metaName": "DisplayMode",
+                  "metaType": "string",
+                  "metaValue": "2"
+                },
+                {
+                  "metaName": "LayoutPos",
+                  "metaType": "string",
+                  "metaValue": "52 222"
+                },
+                {
+                  "metaName": "zValue",
+                  "metaType": "string",
+                  "metaValue": "32.000000"
+                }
+              ]
+            },
+            {
+              "nodeName": "value",
+              "valueType": "float",
+              "metadata": [
+                {
+                  "metaName": "DisplayMode",
+                  "metaType": "string",
+                  "metaValue": "0"
+                },
+                {
+                  "metaName": "LayoutPos",
+                  "metaType": "string",
+                  "metaValue": "502 -78"
+                },
+                {
+                  "metaName": "zValue",
+                  "metaType": "string",
+                  "metaValue": "41.000000"
+                }
+              ]
+            },
+            {
+              "nodeName": "if",
+              "nodeType": "Core::Logic::if",
+              "metadata": [
+                {
+                  "metaName": "DisplayMode",
+                  "metaType": "string",
+                  "metaValue": "2"
+                },
+                {
+                  "metaName": "LayoutPos",
+                  "metaType": "string",
+                  "metaValue": "862 -228"
+                },
+                {
+                  "metaName": "zValue",
+                  "metaType": "string",
+                  "metaValue": "43.000000"
+                }
+              ]
+            },
+            {
+              "nodeName": "test_if_t_is_between_0_and_1",
+              "nodeType": "test_if_t_is_between_0_and_1",
+              "metadata": [
+                {
+                  "metaName": "DisplayMode",
+                  "metaType": "string",
+                  "metaValue": "2"
+                },
+                {
+                  "metaName": "LayoutPos",
+                  "metaType": "string",
+                  "metaValue": "1222 -198"
+                },
+                {
+                  "metaName": "zValue",
+                  "metaType": "string",
+                  "metaValue": "49.000000"
+                }
+              ]
+            },
+            {
+              "nodeName": "lerp",
+              "nodeType": "Core::Math::lerp",
+              "metadata": [
+                {
+                  "metaName": "DisplayMode",
+                  "metaType": "string",
+                  "metaValue": "2"
+                },
+                {
+                  "metaName": "LayoutPos",
+                  "metaType": "string",
+                  "metaValue": "1012 -18"
+                },
+                {
+                  "metaName": "zValue",
+                  "metaType": "string",
+                  "metaValue": "44.000000"
+                }
+              ]
+            },
+            {
+              "nodeName": "if1",
+              "nodeType": "Core::Logic::if",
+              "metadata": [
+                {
+                  "metaName": "DisplayMode",
+                  "metaType": "string",
+                  "metaValue": "2"
+                },
+                {
+                  "metaName": "LayoutPos",
+                  "metaType": "string",
+                  "metaValue": "1612 -78"
+                },
+                {
+                  "metaName": "zValue",
+                  "metaType": "string",
+                  "metaValue": "47.000000"
+                }
+              ]
+            },
+            {
+              "nodeName": "not",
+              "nodeType": "Core::Logic::not",
+              "metadata": [
+                {
+                  "metaName": "DisplayMode",
+                  "metaType": "string",
+                  "metaValue": "0"
+                },
+                {
+                  "metaName": "LayoutPos",
+                  "metaType": "string",
+                  "metaValue": "502 -198"
+                },
+                {
+                  "metaName": "zValue",
+                  "metaType": "string",
+                  "metaValue": "42.000000"
+                }
+              ]
+            }
+          ],
+          "connections": [
+            {
+              "source": "cross1.cross_product",
+              "target": "length_squared.vector"
+            },
+            {
+              "source": "cross1.cross_product",
+              "target": "dot.second"
+            },
+            {
+              "source": "dot.dot_product",
+              "target": "divide__for_t.first.dot_product"
+            },
+            {
+              "source": "length_squared.length_squared",
+              "target": "divide__for_t.first.length_squared"
+            },
+            {
+              "source": "divide__for_t.output",
+              "target": "lerp.fraction"
+            },
+            {
+              "source": "divide__for_t.output",
+              "target": "if.false_case"
+            },
+            {
+              "source": "cross.cross_product",
+              "target": "dot.first"
+            },
+            {
+              "source": "value.output",
+              "target": "if.true_case"
+            },
+            {
+              "source": "if.output",
+              "target": "test_if_t_is_between_0_and_1.t"
+            },
+            {
+              "source": "test_if_t_is_between_0_and_1.is_t2_valid",
+              "target": "if1.condition"
+            },
+            {
+              "source": "test_if_t_is_between_0_and_1.is_t2_valid",
+              "target": ".is_t1_and_t2_valid"
+            },
+            {
+              "source": "lerp.interpolated",
+              "target": "if1.true_case"
+            },
+            {
+              "source": "if1.output",
+              "target": ".seg2_intrsct_pt"
+            },
+            {
+              "source": "not.output",
+              "target": "if.condition"
+            },
+            {
+              "source": ".is_t1_valid",
+              "target": "not.value"
+            },
+            {
+              "source": ".plns_intrsct_line_dir",
+              "target": "cross1.first"
+            },
+            {
+              "source": ".plns_intrsct_line_dir",
+              "target": "cross.second"
+            },
+            {
+              "source": ".cam_to_seg2_ep1",
+              "target": "cross.first"
+            },
+            {
+              "source": ".seg2_ep1_to_ep2",
+              "target": "cross1.second"
+            },
+            {
+              "source": ".seg2_ep1",
+              "target": "lerp.first"
+            },
+            {
+              "source": ".seg2_ep2",
+              "target": "lerp.second"
+            }
+          ],
+          "values": [
+            {
+              "valueName": "value.value",
+              "valueType": "float",
+              "value": "-1f"
+            },
+            {
+              "valueName": "test_if_t_is_between_0_and_1.t",
+              "valueType": "float",
+              "value": "0f"
+            }
+          ],
+          "reservedNodeNames": [
+            {
+              "name": "input"
+            },
+            {
+              "name": "input1"
+            },
+            {
+              "name": "input2"
+            },
+            {
+              "name": "input3"
+            },
+            {
+              "name": "input4"
+            },
+            {
+              "name": "output1"
+            },
+            {
+              "name": "output2"
+            }
+          ]
+        }
+      ],
+      "compoundNodes": [
+        {
+          "nodeName": "calc_planes_intersection_line_direction",
+          "nodeType": "calc_planes_intersection_line_direction",
+          "metadata": [
+            {
+              "metaName": "DisplayMode",
+              "metaType": "string",
+              "metaValue": "2"
+            },
+            {
+              "metaName": "UILayout",
+              "metaType": "string",
+              "metaValue": "{\n    \"NodeLayout\": {\n        \"hideUndeclaredPorts\": false,\n        \"items\": [\n            {\n                \"port\": \"cam_to_seg1_ep1_in\"\n            },\n            {\n                \"port\": \"cam_to_seg2_ep1_in\"\n            },\n            {\n                \"port\": \"seg1_ep1_to_ep2_in\"\n            },\n            {\n                \"port\": \"seg2_ep1_to_ep2_in\"\n            },\n            {\n                \"port\": \"seg1_dir_in\"\n            },\n            {\n                \"port\": \"seg2_dir_in\"\n            },\n            {\n                \"port\": \"seg1_ep1_in\"\n            },\n            {\n                \"port\": \"seg1_ep2_in\"\n            },\n            {\n                \"port\": \"seg2_ep1_in\"\n            },\n            {\n                \"port\": \"seg2_ep2_in\"\n            }\n        ]\n    }\n}\n"
+            },
+            {
+              "metaName": "LayoutPos",
+              "metaType": "string",
+              "metaValue": "253 -392"
+            },
+            {
+              "metaName": "zValue",
+              "metaType": "string",
+              "metaValue": "35.000000"
+            }
+          ]
+        },
+        {
+          "nodeName": "calc_t1_and_seg1_intrsct_pt",
+          "nodeType": "calc_t1_and_seg1_intrsct_pt",
+          "metadata": [
+            {
+              "metaName": "DisplayMode",
+              "metaType": "string",
+              "metaValue": "2"
+            },
+            {
+              "metaName": "LayoutPos",
+              "metaType": "string",
+              "metaValue": "643 -542"
+            },
+            {
+              "metaName": "zValue",
+              "metaType": "string",
+              "metaValue": "39.000000"
+            }
+          ]
+        },
+        {
+          "nodeName": "calc_vectors",
+          "nodeType": "calc_vectors",
+          "metadata": [
+            {
+              "metaName": "DisplayMode",
+              "metaType": "string",
+              "metaValue": "2"
+            },
+            {
+              "metaName": "LayoutPos",
+              "metaType": "string",
+              "metaValue": "-77 -122"
+            },
+            {
+              "metaName": "zValue",
+              "metaType": "string",
+              "metaValue": "34.000000"
+            }
+          ]
+        },
+        {
+          "nodeName": "calc_t2_and_seg2_intrsct_pt",
+          "nodeType": "calc_t2_and_seg2_intrsct_pt",
+          "metadata": [
+            {
+              "metaName": "DisplayMode",
+              "metaType": "string",
+              "metaValue": "2"
+            },
+            {
+              "metaName": "LayoutPos",
+              "metaType": "string",
+              "metaValue": "1033 -452"
+            },
+            {
+              "metaName": "zValue",
+              "metaType": "string",
+              "metaValue": "38.000000"
+            }
+          ]
+        }
+      ],
+      "connections": [
+        {
+          "source": "calc_planes_intersection_line_direction.are_plns_parallel",
+          "target": "calc_t1_and_seg1_intrsct_pt.are_plns_parallel"
+        },
+        {
+          "source": "calc_planes_intersection_line_direction.cam_to_seg1_ep1",
+          "target": "calc_t1_and_seg1_intrsct_pt.cam_to_seg1_ep1"
+        },
+        {
+          "source": "calc_planes_intersection_line_direction.seg1_ep1_to_ep2",
+          "target": "calc_t1_and_seg1_intrsct_pt.seg1_ep1_to_ep2"
+        },
+        {
+          "source": "calc_planes_intersection_line_direction.seg1_ep1",
+          "target": "calc_t1_and_seg1_intrsct_pt.seg1_ep1"
+        },
+        {
+          "source": "calc_planes_intersection_line_direction.seg1_ep2",
+          "target": "calc_t1_and_seg1_intrsct_pt.seg1_ep2"
+        },
+        {
+          "source": "calc_planes_intersection_line_direction.plns_intrsct_line_dir",
+          "target": "calc_t1_and_seg1_intrsct_pt.plns_intrsct_line_dir"
+        },
+        {
+          "source": "calc_planes_intersection_line_direction.plns_intrsct_line_dir",
+          "target": "calc_t2_and_seg2_intrsct_pt.plns_intrsct_line_dir"
+        },
+        {
+          "source": "calc_planes_intersection_line_direction.cam_to_seg2_ep1",
+          "target": "calc_t2_and_seg2_intrsct_pt.cam_to_seg2_ep1"
+        },
+        {
+          "source": "calc_planes_intersection_line_direction.seg2_ep1_to_ep2",
+          "target": "calc_t2_and_seg2_intrsct_pt.seg2_ep1_to_ep2"
+        },
+        {
+          "source": "calc_planes_intersection_line_direction.seg2_ep1",
+          "target": "calc_t2_and_seg2_intrsct_pt.seg2_ep1"
+        },
+        {
+          "source": "calc_planes_intersection_line_direction.seg2_ep2",
+          "target": "calc_t2_and_seg2_intrsct_pt.seg2_ep2"
+        },
+        {
+          "source": "calc_t1_and_seg1_intrsct_pt.seg1_intrsct_pt",
+          "target": ".segment_1_intrsct_pt"
+        },
+        {
+          "source": "calc_t1_and_seg1_intrsct_pt.is_t1_valid",
+          "target": "calc_t2_and_seg2_intrsct_pt.is_t1_valid"
+        },
+        {
+          "source": "calc_vectors.cam_to_seg1_ep1",
+          "target": "calc_planes_intersection_line_direction.cam_to_seg1_ep1_in"
+        },
+        {
+          "source": "calc_vectors.cam_to_seg2_ep1",
+          "target": "calc_planes_intersection_line_direction.cam_to_seg2_ep1_in"
+        },
+        {
+          "source": "calc_vectors.seg1_ep1_to_ep2",
+          "target": "calc_planes_intersection_line_direction.seg1_ep1_to_ep2_in"
+        },
+        {
+          "source": "calc_vectors.seg2_ep1_to_ep2",
+          "target": "calc_planes_intersection_line_direction.seg2_ep1_to_ep2_in"
+        },
+        {
+          "source": "calc_vectors.seg1_ep1",
+          "target": "calc_planes_intersection_line_direction.seg1_ep1_in"
+        },
+        {
+          "source": "calc_vectors.seg1_ep2",
+          "target": "calc_planes_intersection_line_direction.seg1_ep2_in"
+        },
+        {
+          "source": "calc_vectors.seg2_ep1",
+          "target": "calc_planes_intersection_line_direction.seg2_ep1_in"
+        },
+        {
+          "source": "calc_vectors.seg2_ep2",
+          "target": "calc_planes_intersection_line_direction.seg2_ep2_in"
+        },
+        {
+          "source": "calc_t2_and_seg2_intrsct_pt.seg2_intrsct_pt",
+          "target": ".segment_2_intrsct_pt"
+        },
+        {
+          "source": "calc_t2_and_seg2_intrsct_pt.is_t1_and_t2_valid",
+          "target": ".found"
+        },
+        {
+          "source": ".camera_postion",
+          "target": "calc_vectors.cam_postion"
+        },
+        {
+          "source": ".segment_1_endpoint_1",
+          "target": "calc_vectors.seg1_ep1_in"
+        },
+        {
+          "source": ".segment_1_endpoint_2",
+          "target": "calc_vectors.seg1_ep2_in"
+        },
+        {
+          "source": ".segment_2_endpoint_1",
+          "target": "calc_vectors.seg2_ep1_in"
+        },
+        {
+          "source": ".segment_2_endpoint_2",
+          "target": "calc_vectors.seg2_ep2_in"
+        },
+        {
+          "source": ".intrsct_t_epsilon",
+          "target": "calc_t1_and_seg1_intrsct_pt.intrsct_t_epsilon"
+        }
+      ],
+      "values": [
+        {
+          "valueName": "calc_planes_intersection_line_direction.cam_to_seg1_ep1_in",
+          "valueType": "Math::float3",
+          "value": {
+            "x": "0f",
+            "y": "0f",
+            "z": "0f"
+          }
+        },
+        {
+          "valueName": "calc_planes_intersection_line_direction.cam_to_seg2_ep1_in",
+          "valueType": "Math::float3",
+          "value": {
+            "x": "0f",
+            "y": "0f",
+            "z": "0f"
+          }
+        },
+        {
+          "valueName": "calc_t1_and_seg1_intrsct_pt.intrsct_t_epsilon",
+          "valueType": "float",
+          "value": "1.00000001e-07f"
+        },
+        {
+          "valueName": "calc_t1_and_seg1_intrsct_pt.cam_to_seg1_ep1",
+          "valueType": "Math::float3",
+          "value": {
+            "x": "0f",
+            "y": "0f",
+            "z": "0f"
+          }
+        },
+        {
+          "valueName": "calc_t1_and_seg1_intrsct_pt.seg1_ep1_to_ep2",
+          "valueType": "Math::float3",
+          "value": {
+            "x": "0f",
+            "y": "0f",
+            "z": "0f"
+          }
+        },
+        {
+          "valueName": "calc_t1_and_seg1_intrsct_pt.plns_intrsct_line_dir",
+          "valueType": "Math::float3",
+          "value": {
+            "x": "0f",
+            "y": "0f",
+            "z": "0f"
+          }
+        },
+        {
+          "valueName": "calc_vectors.cam_postion",
+          "valueType": "Math::float3",
+          "value": {
+            "x": "0f",
+            "y": "0f",
+            "z": "0f"
+          }
+        },
+        {
+          "valueName": "calc_vectors.seg1_ep1_in",
+          "valueType": "Math::float3",
+          "value": {
+            "x": "0f",
+            "y": "0f",
+            "z": "0f"
+          }
+        },
+        {
+          "valueName": "calc_vectors.seg2_ep1_in",
+          "valueType": "Math::float3",
+          "value": {
+            "x": "0f",
+            "y": "0f",
+            "z": "0f"
+          }
+        },
+        {
+          "valueName": "calc_t2_and_seg2_intrsct_pt.plns_intrsct_line_dir",
+          "valueType": "Math::float3",
+          "value": {
+            "x": "0f",
+            "y": "0f",
+            "z": "0f"
+          }
+        },
+        {
+          "valueName": "calc_t2_and_seg2_intrsct_pt.cam_to_seg2_ep1",
+          "valueType": "Math::float3",
+          "value": {
+            "x": "0f",
+            "y": "0f",
+            "z": "0f"
+          }
+        },
+        {
+          "valueName": "calc_t2_and_seg2_intrsct_pt.seg2_ep1_to_ep2",
+          "valueType": "Math::float3",
+          "value": {
+            "x": "0f",
+            "y": "0f",
+            "z": "0f"
+          }
+        }
+      ],
+      "reservedNodeNames": [
+        {
+          "name": "output2"
+        },
+        {
+          "name": "output3"
+        },
+        {
+          "name": "input"
+        },
+        {
+          "name": "input1"
+        }
+      ]
+    }
+  ]
+}

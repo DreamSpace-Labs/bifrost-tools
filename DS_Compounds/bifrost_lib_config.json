@@ -1,0 +1,19 @@
+{
+  "AminoConfigurations": [
+    {
+      "vendorName": "DreamSpace",
+      "libraryVersion": "1.1.2.1",
+      "libraryName": "DS",
+      "jsonLibs": [
+        {
+          "path": "compounds",
+          "files": []
+        },
+        {
+          "path": "graphs",
+          "files": []
+        }
+      ]
+    }
+  ]
+}

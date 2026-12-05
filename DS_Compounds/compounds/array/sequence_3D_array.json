@@ -1,0 +1,290 @@
+{
+    "header": {
+        "metadata": [
+            {
+                "metaName": "adskFileFormatVersion",
+                "metaValue": "100L"
+            }
+        ]
+    },
+    "namespaces": [],
+    "types": [],
+    "compounds": [
+        {
+            "name": "DS::Array::sequence_3D_array",
+            "metadata": [
+                {
+                    "metaName": "documentation",
+                    "metaType": "string",
+                    "metaValue": "../../docs/ENU/sequence_3D_array.md"
+                },
+                {
+                    "metaName": "icon",
+                    "metaType": "string",
+                    "metaValue": "../../icons/DS.png"
+                },
+                {
+                    "metaName": "io_nodes",
+                    "metadata": [
+                        {
+                            "metaName": "io_inodes",
+                            "metadata": [
+                                {
+                                    "metaName": "input",
+                                    "metadata": [
+                                        {
+                                            "metaName": "io_ports",
+                                            "metadata": [
+                                                {
+                                                    "metaName": "dimension_1_size"
+                                                },
+                                                {
+                                                    "metaName": "dimension_2_size"
+                                                },
+                                                {
+                                                    "metaName": "dimension_3_size"
+                                                },
+                                                {
+                                                    "metaName": "start"
+                                                },
+                                                {
+                                                    "metaName": "step"
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "metaName": "DisplayMode",
+                                            "metaType": "string",
+                                            "metaValue": "2"
+                                        },
+                                        {
+                                            "metaName": "zValue",
+                                            "metaType": "string",
+                                            "metaValue": "39.000000"
+                                        },
+                                        {
+                                            "metaName": "LayoutPos",
+                                            "metaType": "string",
+                                            "metaValue": "-12 156"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "metaName": "io_onodes",
+                            "metadata": [
+                                {
+                                    "metaName": "output",
+                                    "metadata": [
+                                        {
+                                            "metaName": "io_ports",
+                                            "metadata": [
+                                                {
+                                                    "metaName": "sequence"
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "metaName": "DisplayMode",
+                                            "metaType": "string",
+                                            "metaValue": "2"
+                                        },
+                                        {
+                                            "metaName": "zValue",
+                                            "metaType": "string",
+                                            "metaValue": "53.000000"
+                                        },
+                                        {
+                                            "metaName": "LayoutPos",
+                                            "metaType": "string",
+                                            "metaValue": "1278 216"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "metaName": "ViewportRect",
+                    "metaType": "string",
+                    "metaValue": "-521.247 -257.792 2447.26 1629.29"
+                },
+                {
+                    "metaName": "DisplayMode",
+                    "metaType": "string",
+                    "metaValue": "2"
+                },
+                {
+                    "metaName": "zValue",
+                    "metaType": "string",
+                    "metaValue": "120.000000"
+                },
+                {
+                    "metaName": "LayoutPos",
+                    "metaType": "string",
+                    "metaValue": "4106.63 -1272.54"
+                }
+            ],
+            "ports": [
+                {
+                    "portName": "dimension_1_size",
+                    "portDirection": "input",
+                    "portType": "long",
+                    "portDefault": "0"
+                },
+                {
+                    "portName": "dimension_2_size",
+                    "portDirection": "input",
+                    "portType": "long",
+                    "portDefault": "0"
+                },
+                {
+                    "portName": "dimension_3_size",
+                    "portDirection": "input",
+                    "portType": "long",
+                    "portDefault": "0"
+                },
+                {
+                    "portName": "start",
+                    "portDirection": "input",
+                    "portDefaultType": "long",
+                    "portDefault": "0"
+                },
+                {
+                    "portName": "step",
+                    "portDirection": "input",
+                    "portDefaultType": "long",
+                    "portDefault": "0"
+                },
+                {
+                    "portName": "sequence",
+                    "portDirection": "output"
+                }
+            ],
+            "compoundNodes": [
+                {
+                    "nodeName": "seq_dim1_sizes",
+                    "nodeType": "Core::Array::sequence_array",
+                    "metadata": [
+                        {
+                            "metaName": "DisplayMode",
+                            "metaType": "string",
+                            "metaValue": "2"
+                        },
+                        {
+                            "metaName": "zValue",
+                            "metaType": "string",
+                            "metaValue": "41.000000"
+                        },
+                        {
+                            "metaName": "LayoutPos",
+                            "metaType": "string",
+                            "metaValue": "318 96"
+                        }
+                    ]
+                },
+                {
+                    "nodeName": "seq_dim2_sizes",
+                    "nodeType": "Core::Array::sequence_array",
+                    "metadata": [
+                        {
+                            "metaName": "DisplayMode",
+                            "metaType": "string",
+                            "metaValue": "2"
+                        },
+                        {
+                            "metaName": "zValue",
+                            "metaType": "string",
+                            "metaValue": "48.000000"
+                        },
+                        {
+                            "metaName": "LayoutPos",
+                            "metaType": "string",
+                            "metaValue": "648 156"
+                        }
+                    ]
+                },
+                {
+                    "nodeName": "seq_values",
+                    "nodeType": "Core::Array::sequence_array",
+                    "metadata": [
+                        {
+                            "metaName": "DisplayMode",
+                            "metaType": "string",
+                            "metaValue": "2"
+                        },
+                        {
+                            "metaName": "zValue",
+                            "metaType": "string",
+                            "metaValue": "49.000000"
+                        },
+                        {
+                            "metaName": "LayoutPos",
+                            "metaType": "string",
+                            "metaValue": "978 216"
+                        }
+                    ]
+                }
+            ],
+            "connections": [
+                {
+                    "source": ".dimension_1_size",
+                    "target": "seq_dim1_sizes.size"
+                },
+                {
+                    "source": ".dimension_2_size",
+                    "target": "seq_dim1_sizes.start"
+                },
+                {
+                    "source": "seq_dim1_sizes.sequence",
+                    "target": "seq_dim2_sizes.size"
+                },
+                {
+                    "source": ".dimension_3_size",
+                    "target": "seq_dim2_sizes.start"
+                },
+                {
+                    "source": "seq_dim2_sizes.sequence",
+                    "target": "seq_values.size"
+                },
+                {
+                    "source": ".start",
+                    "target": "seq_values.start"
+                },
+                {
+                    "source": ".step",
+                    "target": "seq_values.step"
+                },
+                {
+                    "source": "seq_values.sequence",
+                    "target": ".sequence"
+                }
+            ],
+            "values": [
+                {
+                    "valueName": "seq_dim1_sizes.step",
+                    "valueType": "long",
+                    "value": "0"
+                },
+                {
+                    "valueName": "seq_dim2_sizes.step",
+                    "valueType": "long",
+                    "value": "0"
+                }
+            ],
+            "reservedNodeNames": [
+                {
+                    "name": "input"
+                },
+                {
+                    "name": "output"
+                }
+            ],
+            "libraryDependencies": {
+                "Amino": "3.1.0.8"
+            }
+        }
+    ]
+}
