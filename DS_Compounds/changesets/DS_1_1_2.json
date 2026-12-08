@@ -1,0 +1,19 @@
+{
+    "header": {
+        "metadata": [
+            {
+                "metaName": "adskChangesetFormatVersion",
+                "metaValue": "100L"
+            }
+        ]
+    },
+    "changesets": [
+        {
+            "library": "DS",
+            "version": "1.1.2",
+            "nodeDefinitions": {
+                "DS::Array::find_cam_viewed_segs_intrsct_pts": "DS::Geometry::find_cam_viewed_segs_intrsct_pts"
+            }
+        }
+    ]
+}

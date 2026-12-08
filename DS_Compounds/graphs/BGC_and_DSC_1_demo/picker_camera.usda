@@ -1,0 +1,39 @@
+#usda 1.0
+(
+    defaultPrim = "Rig"
+    startTimeCode = 1
+    endTimeCode = 25
+    framesPerSecond = 24
+    timeCodesPerSecond = 24
+    metersPerUnit = 0.01
+    upAxis = "Y"
+    renderSettingsPrimPath = "/Render/PickerSettings"
+)
+
+def Xform "Rig"
+{
+    def Camera "PickerCamera"
+    {
+        token projection = "perspective"
+        float focalLength = 40
+        float focalLength.timeSamples = {
+            1: 40,
+            25: 80,
+        }
+        float horizontalAperture = 36
+        float verticalAperture = 24
+        float2 clippingRange = (0.1, 10000)
+        double3 xformOp:translate = (0, 1, 8)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+}
+
+def Scope "Render"
+{
+    def RenderSettings "PickerSettings"
+    {
+        rel camera = </Rig/PickerCamera>
+        uniform int2 resolution = (1280, 720)
+        uniform float pixelAspectRatio = 1
+    }
+}

@@ -1,0 +1,227 @@
+#usda 1.0
+(
+    metersPerUnit = 0.01
+    renderSettingsPrimPath = "/Render/DemoSettings"
+    upAxis = "Y"
+)
+
+def Xform "Rig"
+{
+    def Camera "Camera"
+    {
+        float2 clippingRange = (0.1, 10000)
+        float focalLength = 35
+        float horizontalAperture = 36
+        token projection = "perspective"
+        float verticalAperture = 23.999952
+        float3 xformOp:rotateXYZ = (-12.10046, -50, 2.4740323e-15)
+        double3 xformOp:translate = (-6.5790502730383755, 2.467359858733668, -5.33246907059973)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ"]
+    }
+
+    def Camera "Telephoto"
+    {
+        float2 clippingRange = (0.1, 10000)
+        float focalLength = 70
+        float horizontalAperture = 35.999928
+        token projection = "perspective"
+        float verticalAperture = 23.999952
+        token visibility = "invisible"
+        double3 xformOp:translate = (0, 0, 8)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+}
+
+def Xform "Props"
+{
+    def Mesh "Cube"
+    {
+        int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+        int[] faceVertexIndices = [0, 3, 2, 1, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+        normal3f[] normals = [(0, 0, -1), (0, 0, 1), (0, -1, 0), (1, 0, 0), (0, 1, 0), (-1, 0, 0)] (
+            interpolation = "uniform"
+        )
+        point3f[] points = [(-0.35, -0.35, -0.35), (0.35, -0.35, -0.35), (0.35, 0.35, -0.35), (-0.35, 0.35, -0.35), (-0.35, -0.35, 0.35), (0.35, -0.35, 0.35), (0.35, 0.35, 0.35), (-0.35, 0.35, 0.35)]
+        color3f[] primvars:displayColor = [(0.16, 0.58, 0.78)]
+        uniform token subdivisionScheme = "none"
+        float3 xformOp:scale = (3.4434066, 3.4434066, 3.4434066)
+        double3 xformOp:translate = (-0.8, 0.85, -12.741307017607154)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Mesh "Diamond"
+    {
+        int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3]
+        int[] faceVertexIndices = [0, 2, 3, 0, 3, 4, 0, 4, 5, 0, 5, 2, 1, 3, 2, 1, 4, 3, 1, 5, 4, 1, 2, 5]
+        normal3f[] normals = [(0.6092077, 0.5076731, -0.6092077), (-0.6092077, 0.5076731, -0.6092077), (-0.6092077, 0.5076731, 0.6092077), (0.6092077, 0.5076731, 0.6092077), (0.6092077, -0.5076731, -0.6092077), (-0.6092077, -0.5076731, -0.6092077), (-0.6092077, -0.5076731, 0.6092077), (0.6092077, -0.5076731, 0.6092077)] (
+            interpolation = "uniform"
+        )
+        point3f[] points = [(0, 0.48, 0), (0, -0.48, 0), (0.4, 0, 0), (0, 0, -0.4), (-0.4, 0, 0), (0, 0, 0.4)]
+        color3f[] primvars:displayColor = [(0.96, 0.43, 0.12)]
+        uniform token subdivisionScheme = "none"
+        float3 xformOp:scale = (3.516155, 3.516155, 3.516155)
+        double3 xformOp:translate = (3.5563883623728003, 0.85, -10.493565586278716)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Scope "Labels" (
+        hidden = true
+    )
+    {
+        def Xform "CubeInk" (
+            instanceable = true
+            prepend references = [
+                </Props/Cube>,
+                </Looks/CubePrint>
+            ]
+        )
+        {
+        }
+
+        def Xform "DiamondInk" (
+            instanceable = true
+            prepend references = [
+                </Props/Diamond>,
+                </Looks/DiamondPrint>
+            ]
+        )
+        {
+        }
+    }
+}
+
+def Scope "Looks"
+{
+    def Material "Ink"
+    {
+        token outputs:surface.connect = </Looks/Ink/Surface.outputs:surface>
+
+        def Shader "Surface"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (0, 0, 0)
+            float inputs:opacity.connect = </Looks/Ink/Lettering.outputs:a>
+            float inputs:opacityThreshold = 0.01
+            color3f inputs:specularColor = (0, 0, 0)
+            int inputs:useSpecularWorkflow = 1
+            token outputs:surface
+        }
+
+        def Shader "Lettering"
+        {
+            uniform token info:id = "UsdUVTexture"
+            asset inputs:file = @./usd_lettering.png@
+            token inputs:sourceColorSpace = "raw"
+            float2 inputs:st.connect = </Looks/Ink/UV.outputs:result>
+            token inputs:wrapS = "clamp"
+            token inputs:wrapT = "clamp"
+            float outputs:a
+        }
+
+        def Shader "UV"
+        {
+            uniform token info:id = "UsdPrimvarReader_float2"
+            string inputs:varname = "st"
+            float2 outputs:result
+        }
+    }
+
+    class "CubePrint"
+    {
+        def Mesh "Print" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </Looks/Ink>
+            point3f[] points = [(-0.35, -0.35, 0.354), (0.35, -0.35, 0.354), (0.35, 0.35, 0.354), (-0.35, 0.35, 0.354)]
+            texCoord2f[] primvars:st = [(0, 0), (1, 0), (1, 1), (0, 1)] (
+                interpolation = "vertex"
+            )
+            uniform token subdivisionScheme = "none"
+        }
+    }
+
+    class "DiamondPrint"
+    {
+        def Mesh "Print" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [3]
+            int[] faceVertexIndices = [0, 1, 2]
+            rel material:binding = </Looks/Ink>
+            point3f[] points = [(-0.0024, 0.482, 0.0024), (-0.4024, 0.002, 0.0024), (-0.0024, 0.002, 0.4024)]
+            texCoord2f[] primvars:st = [(0.62, 1.225), (-0.145, 0.315), (1.145, 0.315)] (
+                interpolation = "vertex"
+            )
+            uniform token subdivisionScheme = "none"
+        }
+    }
+}
+
+def Xform "World"
+{
+    def Xform "Props"
+    {
+        token visibility = "invisible"
+
+        def Mesh "crate"
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [0, 3, 2, 1, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            point3f[] points = [(-1, 0, -1), (1, 0, -1), (1, 2, -1), (-1, 2, -1), (-1, 0, 1), (1, 0, 1), (1, 2, 1), (-1, 2, 1)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "rail"
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [0, 3, 2, 1, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            point3f[] points = [(-3, 0, 2), (3, 0, 2), (3, 0.25, 2), (-3, 0.25, 2), (-3, 0, 2.25), (3, 0, 2.25), (3, 0.25, 2.25), (-3, 0.25, 2.25)]
+            uniform token subdivisionScheme = "none"
+        }
+    }
+
+    def Xform "Cameras"
+    {
+        def Camera "shot_camera"
+        {
+            float2 clippingRange = (0.1, 10000)
+            float focalLength = 50
+            float horizontalAperture = 36
+            token projection = "perspective"
+            float verticalAperture = 24
+            token visibility = "invisible"
+            double3 xformOp:translate = (0.5, 0.85, 10)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+}
+
+def Xform "cameras"
+{
+    def Camera "render_camera"
+    {
+        float2 clippingRange = (0.1, 10000)
+        float focalLength = 35
+        float horizontalAperture = 36
+        token projection = "perspective"
+        float verticalAperture = 24
+        token visibility = "invisible"
+        double3 xformOp:translate = (0.5, 0.85, 12)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+}
+
+def Scope "Render"
+{
+    def RenderSettings "DemoSettings"
+    {
+        rel camera = </Rig/Camera>
+        uniform float pixelAspectRatio = 1
+        uniform int2 resolution = (2048, 858)
+    }
+}
+
